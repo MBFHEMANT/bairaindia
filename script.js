@@ -1,46 +1,35 @@
-const phone = "918384879754";
-const menuButton = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".nav-links");
-
-menuButton.addEventListener("click", () => {
-  const open = nav.classList.toggle("open");
-  menuButton.setAttribute("aria-expanded", String(open));
-  menuButton.textContent = open ? "×" : "☰";
-});
-
-nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-  nav.classList.remove("open");
-  menuButton.setAttribute("aria-expanded", "false");
-  menuButton.textContent = "☰";
-}));
-
-document.querySelectorAll(".order-button").forEach(button => {
-  button.addEventListener("click", () => {
-    const product = button.dataset.product;
-    const price = button.dataset.price;
-    const message = `Hello BAIRA! I would like to order the ${product} for ${price}. Please share the next steps.`;
-    window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, "_blank", "noopener");
-  });
-});
-
-document.querySelectorAll(".details-toggle").forEach(button => {
-  button.addEventListener("click", () => {
-    const panel = button.nextElementSibling;
-    const open = panel.classList.toggle("open");
-    button.setAttribute("aria-expanded", String(open));
-    button.querySelector("span").textContent = open ? "−" : "＋";
-  });
-});
-
-document.getElementById("year").textContent = new Date().getFullYear();
-
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
-      observer.unobserve(entry.target);
+const WHATSAPP_BASE = 'https://wa.me/918384879754';
+    const packs = {
+      single: { title: 'Single Bottle', pack: '1 × 120 ml', price: '₹299', message: 'Hi BAIRA! I would like to order 1x BAIRA Hair Oil (120 ml) for ₹299 with Free Pan-India Delivery.' },
+      combo: { title: 'Combo Pack', pack: '2 × 120 ml Bottles', price: '₹500', message: 'Hi BAIRA! I would like to order the Combo Pack (2 x 120 ml BAIRA Hair Oil) for ₹500 with Free Pan-India Delivery.' }
+    };
+    const modal = document.getElementById('productModal');
+    let selectedPack = 'single';
+    function orderOnWhatsApp(packKey) {
+      const item = packs[packKey];
+      if (!item) return;
+      window.open(`${WHATSAPP_BASE}?text=${encodeURIComponent(item.message)}`, '_blank', 'noopener,noreferrer');
     }
-  });
-}, { threshold: 0.12 });
-
-document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+    function openDetails(packKey) {
+      const item = packs[packKey];
+      if (!item) return;
+      selectedPack = packKey;
+      document.getElementById('modalTitle').textContent = item.title;
+      document.getElementById('modalPack').textContent = item.pack;
+      document.getElementById('modalPrice').textContent = item.price;
+      modal.classList.add('open');
+      document.body.classList.add('no-scroll');
+      document.getElementById('modalClose').focus();
+    }
+    function closeDetails() { modal.classList.remove('open'); document.body.classList.remove('no-scroll'); }
+    document.querySelectorAll('.details-btn').forEach(btn => btn.addEventListener('click', () => openDetails(btn.dataset.pack)));
+    document.querySelectorAll('.order-btn').forEach(btn => btn.addEventListener('click', () => orderOnWhatsApp(btn.dataset.pack)));
+    document.getElementById('modalOrder').addEventListener('click', () => orderOnWhatsApp(selectedPack));
+    document.getElementById('modalClose').addEventListener('click', closeDetails);
+    modal.addEventListener('click', event => { if (event.target === modal) closeDetails(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape' && modal.classList.contains('open')) closeDetails(); });
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => { const open = navLinks.classList.toggle('show'); menuToggle.setAttribute('aria-expanded', String(open)); menuToggle.textContent = open ? '×' : '☰'; });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { navLinks.classList.remove('show'); menuToggle.setAttribute('aria-expanded','false'); menuToggle.textContent = '☰'; }));
+    document.getElementById('year').textContent = new Date().getFullYear();
