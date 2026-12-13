@@ -1,126 +1,161 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=10.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#f7f3e9" />
-  <meta name="description" content="Discover BAIRA Premium Herbal Hair Oil. Nourishes hair with a focus on scalp care. Free Pan-India delivery. COD and UPI available." />
-  <title>BAIRA | Premium Herbal Hair Oil</title>
-  <link rel="stylesheet" href="style.css?v=2" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6f0">
+  <meta name="description" content="BAIRA Premium Herbal Hair Oil. Thoughtful hair care, delivered across India.">
+  <title>BAIRA — Premium Herbal Hair Oil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
 </head>
 <body>
-  <div class="topline">Complimentary delivery across India · COD &amp; UPI accepted</div>
-  <header>
-    <div class="container nav">
-      <a class="brand" href="#home" aria-label="BAIRA home"><img src="assets/logo.png" alt="BAIRA logo"></a>
-      <nav class="navlinks" id="navLinks" aria-label="Main navigation">
-        <a href="#results">Results</a><a href="#products">Products</a><a href="#contact">Contact</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="BAIRA home"><img src="logo.png" alt="BAIRA" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-fallback">BAIRA</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#results">Results</a><a href="#products">Products</a><a href="#contact" class="nav-cta">Contact</a>
       </nav>
-      <a class="nav-cta" href="#products">Explore Products <span aria-hidden="true">↗</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     </div>
   </header>
 
   <main id="home">
     <section class="hero">
-      <div class="container hero-grid">
+      <div class="wrap hero-grid">
         <div>
-          <div class="eyebrow">A thoughtful hair-care ritual</div>
-          <h1>Care that starts at the <em>roots.</em></h1>
-          <p class="hero-copy">Meet BAIRA Premium Herbal Hair Oil — a simple addition to your hair-care routine, made for nourishing hair and caring for your scalp.</p>
-          <div class="trust-row"><span class="trust"><span>✦</span> Free Pan-India Delivery</span><span class="trust"><span>✓</span> COD &amp; UPI Available</span></div>
-          <a class="btn" href="#products">Find your BAIRA pack <span aria-hidden="true">→</span></a>
+          <span class="eyebrow">A little care, every day</span>
+          <h1>Make room for <em>healthier-looking</em>, beautifully cared-for hair.</h1>
+          <p class="hero-copy">Meet BAIRA Premium Herbal Hair Oil — a thoughtful hair-care ritual made to nourish your hair and support a cared-for scalp, with a soft-looking shine.</p>
+          <div class="trust-row">
+            <span class="trust-pill">🚚 Pan-India Free Delivery</span>
+            <span class="trust-pill">💵 COD &amp; UPI Available</span>
+          </div>
+          <a class="btn btn-primary" href="#products">Shop BAIRA Hair Oil <span aria-hidden="true">→</span></a>
         </div>
-        <div class="hero-visual" aria-label="BAIRA Premium Herbal Hair Oil product">
-          <div class="hero-orbit"></div><img class="hero-product" src="assets/product.png" alt="BAIRA Premium Herbal Hair Oil 120 ml bottle and box">
-          <div class="hero-stamp">Nourishes hair.<br>Healthy you.</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="results" id="results">
-      <div class="container result-grid">
-        <div class="result-frame"><img src="assets/results.png" alt="Brand-provided before and after hair appearance comparison"></div>
-        <div class="result-copy">
-          <div class="eyebrow">The BAIRA difference</div>
-          <h2>Make hair care a moment of care.</h2>
-          <p>Build a consistent routine with BAIRA Premium Herbal Hair Oil. The product packaging highlights nourishment and everyday scalp care.</p>
-          <ul class="result-points"><li><span class="check">✓</span><span>Hair nourishment</span></li><li><span class="check">✓</span><span>Scalp-care focused</span></li><li><span class="check">✓</span><span>Easy-to-choose 120 ml packs</span></li></ul>
-          <p class="fineprint">The comparison image is supplied by the brand. Individual experiences and results may vary; this image is not a guarantee of results.</p>
-          <a class="btn" href="#products">Explore BAIRA <span aria-hidden="true">→</span></a>
+        <div class="hero-visual">
+          <img src="product.png" alt="BAIRA Premium Herbal Hair Oil 120 ml bottle and box">
+          <div class="visual-note">Premium Hair Care · 120 ml</div>
         </div>
       </div>
     </section>
 
-    <section class="products" id="products">
-      <div class="container">
-        <div class="section-head"><div class="eyebrow">Choose your pack</div><h2>Your BAIRA hair-care essential</h2><p>One thoughtful purchase, delivered free anywhere in India.</p></div>
+    <section class="results-section" id="results">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">The BAIRA ritual</span>
+          <h2>Care that shows in the way your hair feels</h2>
+          <p>See the supplied before-and-after image, then make a consistent hair-care ritual your own.</p>
+        </div>
+        <div class="results-frame"><img src="results.png" alt="Before and after hair appearance comparison image"></div>
+        <div class="benefit-grid">
+          <article class="benefit"><div class="benefit-icon">♡</div><div><h3>Hair Fall Care</h3><p>Promoted on the product pack as part of its hair-care benefits.</p></div></article>
+          <article class="benefit"><div class="benefit-icon">✧</div><div><h3>Scalp Care &amp; Comfort</h3><p>A nourishing step to add to your regular scalp-care routine.</p></div></article>
+          <article class="benefit"><div class="benefit-icon">✦</div><div><h3>Healthy-Looking Shine</h3><p>For hair that looks cared for, smooth and glossy.</p></div></article>
+        </div>
+        <p style="text-align:center;color:var(--bark);font-size:12px;margin:18px auto 0;max-width:780px">Before-and-after imagery is illustrative and does not guarantee individual results. Product-pack claims are brand statements; results vary from person to person.</p>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Choose your ritual</span>
+          <h2>Bring BAIRA home</h2>
+          <p>Choose a single bottle or stock up with the value combo. Pan-India delivery is on us.</p>
+        </div>
         <div class="product-grid">
-          <article class="product-card">
-            <img src="assets/product.png" alt="One 120 ml BAIRA hair oil bottle">
-            <h3>Single Bottle</h3><div class="pack">1 × 120 ml · Premium Herbal Hair Oil</div>
-            <div class="price-row"><span class="price">₹299</span></div>
-            <span class="delivery">✦ Free Pan-India Delivery</span>
-            <div class="card-actions"><button class="btn btn-outline details-btn" data-pack="single">View Details</button><button class="btn order-btn" data-pack="single">Order Now</button></div>
+          <article class="product-card" data-product="single">
+            <div class="product-image" data-open-product="single" role="button" tabindex="0" aria-label="View single bottle details"><img src="product.png" alt="BAIRA hair oil single bottle pack"></div>
+            <div class="product-info">
+              <div class="tag-row"><span class="tag">Free Pan-India Delivery</span></div>
+              <h3 class="product-title" data-open-product="single" role="button" tabindex="0">Single Bottle · 120 ml</h3>
+              <p class="product-sub">A simple way to begin your BAIRA hair-care ritual.</p>
+              <div class="price-line"><span class="price">₹299</span></div>
+              <div class="product-actions">
+                <button class="btn btn-outline" type="button" data-open-product="single">View Details</button>
+                <a class="btn btn-primary" href="https://wa.me/918384879754?text=Hello%20BAIRA%2C%20I%27d%20like%20to%20order%20one%20120%20ml%20bottle%20for%20%E2%82%B9299.">Order on WhatsApp</a>
+              </div>
+            </div>
           </article>
-          <article class="product-card featured">
-            <span class="popular">BEST VALUE</span>
-            <img src="assets/product.png" alt="Two BAIRA hair oil bottles in the combo pack">
-            <h3>Combo Pack</h3><div class="pack">2 × 120 ml · Double the pack</div>
-            <div class="price-row"><span class="price">₹500</span></div>
-            <span class="delivery save">Best Value · Save ₹98</span><span class="delivery">✦ Free Pan-India Delivery</span>
-            <div class="card-actions"><button class="btn btn-outline details-btn" data-pack="combo">View Details</button><button class="btn order-btn" data-pack="combo">Order Now</button></div>
+          <article class="product-card" data-product="combo">
+            <div class="product-image" data-open-product="combo" role="button" tabindex="0" aria-label="View combo pack details"><img src="product.png" alt="BAIRA hair oil combo pack"></div>
+            <div class="product-info">
+              <div class="tag-row"><span class="tag gold">Best Value · Save ₹98</span><span class="tag">Free Pan-India Delivery</span></div>
+              <h3 class="product-title" data-open-product="combo" role="button" tabindex="0">Combo Pack · 2 × 120 ml</h3>
+              <p class="product-sub">Two bottles for a longer, uninterrupted routine.</p>
+              <div class="price-line"><span class="price">₹500</span><span class="old-price">₹598</span><span class="save">Save ₹98</span></div>
+              <div class="product-actions">
+                <button class="btn btn-outline" type="button" data-open-product="combo">View Details</button>
+                <a class="btn btn-primary" href="https://wa.me/918384879754?text=Hello%20BAIRA%2C%20I%27d%20like%20to%20order%20the%202%20x%20120%20ml%20combo%20pack%20for%20%E2%82%B9500.">Order on WhatsApp</a>
+              </div>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="promise">
-      <div class="container promise-grid">
-        <div class="promise-item"><div class="symbol">✧</div><h3>Free Pan-India Delivery</h3><p>No delivery charge across India.</p></div>
-        <div class="promise-item"><div class="symbol">₹</div><h3>Cash on Delivery</h3><p>Pay conveniently when your order arrives.</p></div>
-        <div class="promise-item"><div class="symbol">▣</div><h3>UPI Accepted</h3><p>Simple and convenient digital payment.</p></div>
+    <section class="contact-band">
+      <div class="wrap contact-inner">
+        <div><h2>Ready to make BAIRA part of your routine?</h2><p>Message us directly for help with your order.</p></div>
+        <a class="btn btn-light" href="https://wa.me/918384879754?text=Hello%20BAIRA%2C%20I%20have%20a%20question%20about%20your%20hair%20oil.">Chat with BAIRA on WhatsApp</a>
       </div>
-    </section>
-
-    <section class="contact" id="contact">
-      <div class="container"><div class="contact-panel"><div class="eyebrow">We're here to help</div><h2>Have a question about BAIRA?</h2><p>Message us on WhatsApp for product or order queries.</p><a class="btn" href="https://wa.me/918384879754" target="_blank" rel="noopener">Chat with BAIRA on WhatsApp ↗</a></div></div>
     </section>
   </main>
 
-  <footer>
-    <div class="container">
+  <footer id="contact">
+    <div class="wrap">
       <div class="footer-grid">
-        <div class="footer-about"><img class="footer-logo" src="assets/logo.png" alt="BAIRA"><p>A thoughtful hair-care ritual. BAIRA Premium Herbal Hair Oil — nourishes hair, healthy you.</p></div>
-        <div class="footer-col"><h3>Quick Links</h3><div class="footer-links"><a href="#home">Home</a><a href="#results">Results</a><a href="#products">Products</a><a href="#contact">Contact</a></div></div>
-        <div class="footer-col"><h3>Connect with us</h3><div class="footer-links"><a href="https://wa.me/918384879754" target="_blank" rel="noopener">WhatsApp: +91 8384879754</a><a href="https://instagram.com/bairaindia" target="_blank" rel="noopener">Instagram: @bairaindia</a><span>Free Pan-India Delivery</span><span>COD &amp; UPI Available</span></div></div>
+        <div class="footer-brand">
+          <a class="brand" href="#home" aria-label="BAIRA home"><img src="logo.png" alt="BAIRA" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-fallback">BAIRA</span></a>
+          <p>Premium hair care, inspired by a simple belief: make time for a little care, every day.</p>
+        </div>
+        <div class="footer-col"><h3>Explore</h3><div class="footer-links"><a href="#results">Results</a><a href="#products">Products</a><a href="https://wa.me/918384879754?text=Hello%20BAIRA%2C%20I%27d%20like%20to%20place%20an%20order.">Order on WhatsApp</a></div></div>
+        <div class="footer-col"><h3>Get in touch</h3><div class="footer-links"><a href="https://wa.me/918384879754">WhatsApp: +91 8384879754</a><a href="https://instagram.com/bairaindia" target="_blank" rel="noopener noreferrer">Instagram: @bairaindia ↗</a></div><p>Pan-India Free Delivery<br>Cash on Delivery &amp; UPI Available</p></div>
       </div>
-      <div class="footer-bottom"><span>© <span id="year"></span> BAIRA. All rights reserved.</span><span>Made with care for your hair-care routine.</span></div>
-      <div class="rh-watermark">Developed by RH Develops</div>
+      <div class="assurance"><span>© 2026 BAIRA India. All Rights Reserved.</span><span>Made for your everyday hair-care ritual.</span></div>
+      <p class="developer">developed by rh develops</p>
     </div>
   </footer>
 
-  <a class="wa-float" href="https://wa.me/918384879754" target="_blank" rel="noopener" aria-label="Chat with BAIRA on WhatsApp">
-    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3C8.85 3 3.02 8.78 3.02 15.9c0 2.28.61 4.51 1.77 6.47L3 29l6.82-1.77a13.1 13.1 0 0 0 6.2 1.56h.01c7.17 0 13-5.78 13-12.9C29.03 8.78 23.2 3 16.02 3zm0 23.6h-.01a10.8 10.8 0 0 1-5.5-1.5l-.4-.24-4.05 1.05 1.08-3.93-.26-.4a10.6 10.6 0 0 1-1.64-5.68c0-5.9 4.85-10.7 10.8-10.7 2.88 0 5.59 1.11 7.63 3.14a10.56 10.56 0 0 1 3.17 7.56c0 5.9-4.85 10.7-10.8 10.7zm5.92-8.02c-.32-.16-1.9-.93-2.2-1.03-.3-.11-.51-.16-.73.16-.21.32-.84 1.03-1.03 1.24-.19.21-.38.24-.7.08-.32-.16-1.35-.49-2.57-1.56-.95-.83-1.59-1.85-1.78-2.17-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.74-1-2.38-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.09-1.13 2.65s1.16 3.07 1.32 3.28c.16.21 2.28 3.45 5.52 4.84.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.77 2.17-1.51.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.62-.37z"/></svg>
+  <a class="whatsapp-float" href="https://wa.me/918384879754" target="_blank" rel="noopener noreferrer" aria-label="Chat with BAIRA on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.4L3.3 29l6.8-1.8A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4 .0 1.1-3.9-.3-.4a10.4 10.4 0 1 1 8.9 6Zm5.7-7.8c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6s-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.6s1.2 3 1.4 3.2c.2.2 2.3 3.5 5.6 4.9.8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg>
   </a>
 
-  <div class="modal-backdrop" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal">
-      <button class="modal-close" id="modalClose" aria-label="Close product details">×</button>
-      <div class="modal-image"><img src="assets/product.png" alt="BAIRA Premium Herbal Hair Oil"></div>
+  <div class="modal-backdrop" id="productModal" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="Close product details">×</button>
       <div class="modal-content">
-        <div class="eyebrow">BAIRA · Premium Hair Care</div>
-        <h2 id="modalTitle">Single Bottle</h2><div class="pack" id="modalPack">1 × 120 ml</div><div class="modal-price" id="modalPrice">₹299</div>
-        <strong>Product highlights</strong>
-        <ul class="detail-list"><li>Premium Herbal Hair Oil</li><li>By Vedic Formula</li><li>Nourishes hair</li><li>Scalp care</li><li>Packaging highlights: hair-fall prevention and dandruff control</li></ul>
-        <strong>Payment &amp; delivery</strong>
-        <ul class="detail-list"><li>Free Pan-India Delivery</li><li>Cash on Delivery and UPI accepted</li></ul>
-        <div class="modal-note">Usage directions are not shown in the supplied packaging image. Please contact BAIRA for product-use guidance.</div>
-        <button class="btn" id="modalOrder">Order Now on WhatsApp ↗</button>
+        <div class="modal-photo"><img src="product.png" alt="BAIRA Premium Herbal Hair Oil product"></div>
+        <div class="modal-copy">
+          <span class="eyebrow">BAIRA Premium Hair Oil</span>
+          <h2 id="modalTitle">Single Bottle · 120 ml</h2>
+          <div class="modal-price" id="modalPrice">₹299</div>
+          <h3>Key Benefits</h3>
+          <ul>
+            <li>Brand-pack claims include nourishing hair and hair-fall care.</li>
+            <li>Promoted for scalp care and dandruff control.</li>
+            <li>Designed as part of a regular hair-care routine.</li>
+          </ul>
+          <h3>Specifications</h3>
+          <ul>
+            <li><strong>Net volume:</strong> 120 ml per bottle</li>
+            <li><strong>Shelf life:</strong> Not stated on the supplied product image.</li>
+            <li><strong>Hair type suitability:</strong> Not specified on the supplied product image.</li>
+            <li><strong>Texture:</strong> Not specified on the supplied product image.</li>
+          </ul>
+          <h3>How to Use</h3>
+          <p>The supplied product image does not show application directions. Please follow the instructions printed on the bottle or packaging.</p>
+          <div class="assurance-box">🚚 Pan-India Free Delivery &nbsp; · &nbsp; COD &amp; UPI Accepted</div>
+          <a class="btn btn-primary modal-order" id="modalOrder" href="https://wa.me/918384879754">Order Now on WhatsApp</a>
+        </div>
       </div>
-    </div>
+    </section>
   </div>
 
-  <script src="script.js?v=2" defer></script>
+    <script src="script.js" defer></script>
+
 </body>
 </html>
