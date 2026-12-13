@@ -1,28 +1,16 @@
-BAIRA WEBSITE
+BAIRA INDIA — UPDATED VERTICAL WEBSITE
 
-Files:
-- index.html: website structure
-- style.css: responsive styling
-- script.js: WhatsApp ordering, mobile menu, detail accordions and reveal animations
-- assets/: your uploaded BAIRA logo, product image and before/after image
+This version is rebuilt around a vertical, mobile-first layout:
+- Hero text uses the full available width; product photo is underneath.
+- Product cards are one above the other, never side by side.
+- Before/after image is full width, with copy below.
+- Ingredient groups and contact details stack vertically.
+- Larger text and buttons with reduced side margins.
+- The vertical layout is retained on desktop too.
 
-To preview:
-1. Extract the ZIP.
-2. Open index.html in a browser.
+Files: index.html, style.css, script.js, assets/
+Keep all files and the assets folder together.
+Open index.html to preview or upload the folder contents to GitHub Pages.
 
-WhatsApp:
-+91 83848 79754
-
-Instagram:
-@bairaindia
-
-Current product details:
-- Single bottle: 120 ml — ₹299
-- Combo pack: 2 × 120 ml — ₹500
-- Free delivery across India
-- Cash on Delivery and UPI available
-
-Before publishing:
-- Confirm all product/packaging claims and regulatory requirements.
-- Add any required business address, customer-care email, privacy policy, terms and return/refund policy.
-- Test WhatsApp links on mobile and desktop.
+Prices: 120 ml single bottle ₹299; two-bottle combo ₹500.
+WhatsApp orders: +91 83848 79754.
