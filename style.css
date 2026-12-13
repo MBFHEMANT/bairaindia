@@ -2,3 +2,60 @@
 @media(min-width:700px){.site-header{padding:0 max(6%,calc((100% - 1120px)/2))}.section-pad{padding-left:max(6%,calc((100% - 1080px)/2));padding-right:max(6%,calc((100% - 1080px)/2))}.hero{min-height:650px;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:5%;padding-top:55px;padding-bottom:65px}.hero h1{font-size:70px}.hero-visual{margin:0}.hero-image-wrap{height:520px;border-radius:220px 220px 24px 24px}.image-stamp{right:-22px;bottom:25px}.hero-desc{font-size:16px}.trust-strip{font-size:12px;padding:22px}.shop-section{padding-top:95px;padding-bottom:95px}.section-heading h2{font-size:60px}.product-grid{grid-template-columns:1fr 1fr;gap:24px}.product-photo{height:340px}.product-info{padding:24px}.story-section{display:grid;grid-template-columns:1.05fr .95fr;align-items:stretch}.story-image{height:auto;min-height:480px}.story-copy{padding:70px 10%}.story-copy h2{font-size:56px}.ingredients-section{padding-top:100px;padding-bottom:100px}.ingredient-groups{display:grid;grid-template-columns:1fr 1fr;align-items:start}.ingredient-group:first-child{grid-row:span 2}.ingredient-list div{font-size:13px}.ritual-section{padding:85px max(8%,calc((100% - 1000px)/2))}.connect-section{padding-top:90px;padding-bottom:85px}.connect-section h2{font-size:60px}.site-footer{padding-top:45px}.whatsapp-float{right:28px;bottom:28px}}
 @media(max-width:360px){.site-header{height:66px}.brand{width:108px}.hero h1{font-size:42px}.hero-image-wrap{height:330px}.trust-strip{font-size:9px;padding:15px 3%}.product-photo{height:235px}.product-title-row h3{font-size:18px}.product-title-row strong{font-size:22px}.section-pad{padding-left:5%;padding-right:5%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* BAIRA MOBILE-FIRST REFINEMENT: vertical flow, wide reading area, larger type/buttons */
+@media (max-width: 699px) {
+  html{scroll-padding-top:84px} body{font-size:19px}
+  .announcement{min-height:40px;padding:11px 10px;font-size:12px;letter-spacing:.09em}
+  .site-header{height:82px;padding:0 22px}.brand{width:142px;height:62px}
+  .header-order{padding:15px 22px;font-size:15px}
+  .section-pad{padding-left:22px;padding-right:22px}
+  .hero{display:flex;flex-direction:column;align-items:stretch;gap:30px;padding:42px 22px 38px}
+  .hero-copy{width:100%}.eyebrow{font-size:13px;letter-spacing:.14em;margin-bottom:19px}
+  .eyebrow-line{width:28px;margin-right:9px}
+  .hero h1{font-size:clamp(56px,15vw,76px);line-height:1.02;letter-spacing:-.05em}
+  .hero h1 br,.section-heading h2 br,.story-copy h2 br,.connect-section h2 br{display:none}
+  .hero-desc{max-width:none;font-size:19px;line-height:1.72;margin:23px 0 27px}
+  .primary-btn,.light-btn{min-width:250px;min-height:66px;padding:19px 24px;font-size:18px;gap:24px}
+  .primary-btn span,.light-btn span{font-size:24px}
+  .hero-note{margin-top:25px;font-size:16px;gap:11px}.note-icon{font-size:22px}
+  .hero-visual{width:100%;margin:0}.hero-image-wrap{width:100%;height:auto;aspect-ratio:1/1.06;border-radius:150px 150px 22px 22px}
+  .image-stamp{width:88px;height:88px;right:8px;bottom:14px}.image-stamp span{font-size:19px}.image-stamp small{font-size:7px}
+  .trust-strip{flex-direction:column;align-items:stretch;gap:0;padding:10px 28px;font-size:16px;text-align:left}
+  .trust-strip div{min-height:54px;justify-content:flex-start;gap:12px}.trust-strip i{width:100%;height:1px}
+  .shop-section{padding-top:66px;padding-bottom:66px}.section-heading{margin-bottom:30px}
+  .section-heading h2,.story-copy h2,.connect-section h2{font-size:clamp(46px,12.5vw,62px);line-height:1.06}
+  .section-heading>p:last-child{font-size:18px;line-height:1.7;margin-top:17px}
+  .product-grid{display:flex;flex-direction:column;gap:28px}.product-card{width:100%;border-radius:20px}
+  .product-photo{height:auto;aspect-ratio:1/1}.photo-tag{left:17px;top:17px;padding:10px 15px;font-size:11px}
+  .product-info{padding:25px 22px 23px}
+  .product-title-row{display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+  .product-title-row h3{font-size:27px;line-height:1.2}.product-title-row p{font-size:16px}.product-title-row strong{font-size:34px}
+  .mini-specs{padding:18px 0 19px;gap:11px;font-size:16px}
+  .saving{margin:17px 0 19px;padding:14px;font-size:16px}
+  .order-btn{min-height:68px;padding:18px 20px;border-radius:12px;font-size:18px}.order-btn span{font-size:24px}
+  .order-note{font-size:14px;line-height:1.65;margin:20px 0 0}
+  .story-section{display:flex;flex-direction:column}.story-image{order:1;width:100%;height:auto;aspect-ratio:1/1}
+  .story-copy{order:2;padding:44px 24px 48px}
+  .story-copy>p:not(.eyebrow){font-size:18px;line-height:1.8;margin:20px 0}
+  .text-link{font-size:17px;padding-bottom:10px}.disclaimer{font-size:12px;line-height:1.6}
+  .ingredients-section{padding-top:68px;padding-bottom:68px}
+  .ingredient-groups{display:flex;flex-direction:column;gap:18px}.ingredient-group{border-radius:16px}
+  .group-title{padding:21px 19px;gap:17px}.group-title>span{font-size:32px}.group-title h3{font-size:24px}.group-title small{font-size:14px}
+  .ingredient-list{padding:5px 19px}.ingredient-list div{padding:17px 0;gap:10px;font-size:16px;line-height:1.4}
+  .ingredient-list b{font-size:16px}.formula-note{font-size:13px;line-height:1.6}
+  .ritual-section{padding:58px 25px}.ritual-inner{max-width:none}
+  .ritual-inner h2{font-size:clamp(46px,12.5vw,62px)}
+  .ritual-inner>p:not(.eyebrow){max-width:none;font-size:18px;line-height:1.8;margin:20px 0 28px}
+  .ritual-leaf{font-size:180px}
+  .connect-section{padding-top:68px;padding-bottom:60px}
+  .connect-section>p:not(.eyebrow){max-width:none;font-size:18px;line-height:1.8;margin:20px 0 27px}
+  .contact-link{gap:16px;padding:20px 0}.social-icon{width:52px;height:52px;font-size:27px}
+  .contact-link small{font-size:11px}.contact-link b{font-size:18px}.contact-link .arrow{font-size:24px}
+  .site-footer{padding:42px 22px 24px}.footer-brand{font-size:36px}
+  .site-footer>p{font-size:15px;margin:11px 0 28px}
+  .footer-bottom{flex-direction:column;align-items:center;gap:12px;font-size:12px}
+  .whatsapp-float{width:68px;height:68px;right:17px;bottom:calc(17px + env(safe-area-inset-bottom))}
+  .whatsapp-float svg{width:37px;height:37px}
+}
+@media(max-width:380px){.section-pad,.hero{padding-left:18px;padding-right:18px}.site-header{padding-left:18px;padding-right:18px}.hero h1{font-size:54px}.product-info{padding-left:18px;padding-right:18px}}
