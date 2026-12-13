@@ -161,3 +161,503 @@ img, svg, video {
   .results-caption { font-size: 8px; }
   .footer-main { grid-template-columns: 1fr 1fr; }
 }
+
+
+
+
+
+
+
+
+/* ==========================================
+   BAIRA — PROFESSIONAL MOBILE REDESIGN
+   Paste this at the VERY END of style.css
+========================================== */
+
+@media screen and (max-width: 900px) {
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+  }
+
+  body {
+    font-size: 16px;
+    overflow-x: hidden;
+  }
+
+  /* ANNOUNCEMENT BAR */
+  .announcement {
+    height: auto;
+    min-height: 38px;
+    padding: 10px 12px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-align: center;
+    line-height: 1.5;
+  }
+
+  /* HEADER */
+  .site-header {
+    height: 76px;
+    padding: 0 5%;
+    gap: 12px;
+  }
+
+  .brand {
+    width: 135px;
+    height: 58px;
+    flex-shrink: 0;
+  }
+
+  .menu-toggle {
+    display: block;
+    order: 3;
+    font-size: 30px;
+    padding: 8px;
+    margin-left: 0;
+  }
+
+  .header-cta {
+    margin-left: auto;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: #f8f4eb;
+    padding: 15px 7% 25px;
+    flex-direction: column;
+    gap: 0;
+    box-shadow: 0 12px 25px rgba(0,0,0,.10);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    font-size: 17px;
+    padding: 15px 0;
+    border-bottom: 1px solid #e5e2d8;
+  }
+
+  /* GENERAL WIDTH */
+  .section-wrap {
+    width: 90%;
+    max-width: 100%;
+  }
+
+  /* HERO SECTION */
+  .hero {
+    width: 90%;
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+    padding-top: 48px;
+    padding-bottom: 55px;
+  }
+
+  .eyebrow {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    line-height: 1.5;
+  }
+
+  .hero h1 {
+    font-size: clamp(44px, 7vw, 60px);
+    line-height: 1.12;
+    letter-spacing: -1px;
+  }
+
+  .hero-text {
+    font-size: 18px;
+    line-height: 1.75;
+    margin: 20px 0 25px;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .button {
+    min-height: 54px;
+    padding: 16px 22px;
+    font-size: 15px;
+  }
+
+  .text-link {
+    font-size: 15px;
+  }
+
+  .hero-points {
+    margin-top: 32px;
+    gap: 0;
+    flex-wrap: wrap;
+  }
+
+  .hero-points div {
+    padding: 0 12px;
+  }
+
+  .hero-points div:first-child {
+    padding-left: 0;
+  }
+
+  .hero-points b {
+    font-size: 15px;
+  }
+
+  .hero-points small {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  /* HERO PRODUCT IMAGE */
+  .hero-visual {
+    width: 100%;
+    height: clamp(340px, 60vw, 460px);
+    margin: 25px 0 0;
+  }
+
+  .hero-image-card {
+    width: 76%;
+    height: 90%;
+  }
+
+  .hero-orbit {
+    width: min(82vw, 440px);
+    height: min(82vw, 440px);
+  }
+
+  .orbit-two {
+    width: min(90vw, 480px);
+    height: min(90vw, 480px);
+  }
+
+  .hero-stamp {
+    width: 85px;
+    height: 85px;
+    font-size: 17px;
+  }
+
+  .hero-stamp small {
+    font-size: 8px;
+  }
+
+  .floating-note {
+    font-size: 12px;
+    padding: 13px 16px;
+  }
+
+  /* TRUST STRIP */
+  .trust-strip {
+    padding: 22px 6%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px 22px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  /* BEFORE / AFTER RESULTS */
+  .results {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(40px, 6.5vw, 54px);
+    line-height: 1.15;
+  }
+
+  .section-heading > p:last-child {
+    font-size: 17px;
+    line-height: 1.75;
+    margin-top: 17px;
+  }
+
+  .results-frame {
+    width: 100%;
+    padding: 8px;
+  }
+
+  .results-frame img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .results-caption {
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  /* SHOP SECTION */
+  .shop-section {
+    padding: 75px 0;
+  }
+
+  .product-grid {
+    width: 100%;
+    max-width: 620px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .product-card {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .product-photo {
+    height: clamp(270px, 65vw, 410px);
+  }
+
+  .product-tag {
+    font-size: 11px;
+    padding: 9px 12px;
+  }
+
+  .product-info {
+    padding: 22px 10px 12px;
+  }
+
+  .product-kicker {
+    font-size: 12px;
+  }
+
+  .product-title-row h3 {
+    font-size: clamp(27px, 4.5vw, 34px);
+  }
+
+  .volume {
+    font-size: 12px;
+    padding: 8px 11px;
+  }
+
+  .product-desc {
+    font-size: 16px;
+    line-height: 1.75;
+    margin: 16px 0 20px;
+  }
+
+  .price-row strong {
+    font-size: 34px;
+  }
+
+  .price-row span {
+    font-size: 13px;
+  }
+
+  .details-toggle {
+    font-size: 15px;
+    padding: 18px 0 12px;
+  }
+
+  .details-panel {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .order-button {
+    min-height: 58px;
+    font-size: 16px;
+  }
+
+  .secure-note {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  /* ABOUT SECTION */
+  .about {
+    width: 90%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 35px;
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .about-art {
+    width: 100%;
+    height: clamp(300px, 65vw, 430px);
+  }
+
+  .about h2 {
+    font-size: clamp(40px, 6.5vw, 54px);
+    line-height: 1.15;
+  }
+
+  .about-copy > p:not(.eyebrow) {
+    font-size: 17px;
+    line-height: 1.8;
+  }
+
+  .feature-list b {
+    font-size: 15px;
+  }
+
+  .feature-list small {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* DELIVERY SECTION */
+  .delivery-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+  }
+
+  .delivery-inner h2 {
+    font-size: clamp(40px, 6.5vw, 53px);
+    line-height: 1.15;
+  }
+
+  .delivery-perks {
+    width: 100%;
+    gap: 16px;
+  }
+
+  .delivery-perks p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  /* FOOTER */
+  .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 22px;
+    padding-top: 50px;
+    padding-bottom: 40px;
+  }
+
+  .footer-brand p,
+  .footer-order > p:not(.footer-label) {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .footer-label {
+    font-size: 11px;
+  }
+
+  .footer-main a:not(.button) {
+    font-size: 14px;
+  }
+
+  .footer-bottom {
+    font-size: 12px;
+    line-height: 1.6;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  /* WHATSAPP FLOATING BUTTON */
+  .whatsapp-float {
+    width: 58px;
+    height: 58px;
+    right: 18px;
+    bottom: 20px;
+  }
+}
+
+
+/* SMALL PHONES */
+@media screen and (max-width: 420px) {
+
+  .site-header {
+    height: 70px;
+  }
+
+  .brand {
+    width: 115px;
+    height: 50px;
+  }
+
+  .nav-links {
+    top: 70px;
+  }
+
+  .hero {
+    padding-top: 38px;
+  }
+
+  .hero h1 {
+    font-size: clamp(39px, 11vw, 47px);
+  }
+
+  .hero-text {
+    font-size: 16px;
+  }
+
+  .hero-visual {
+    height: 330px;
+  }
+
+  .hero-points div {
+    padding: 0 9px;
+  }
+
+  .hero-points b {
+    font-size: 13px;
+  }
+
+  .hero-points small {
+    font-size: 10px;
+  }
+
+  .section-heading h2 {
+    font-size: 39px;
+  }
+
+  .section-heading > p:last-child {
+    font-size: 15px;
+  }
+
+  .product-photo {
+    height: 275px;
+  }
+
+  .product-title-row h3 {
+    font-size: 26px;
+  }
+
+  .about-art {
+    height: 290px;
+  }
+
+  .footer-main {
+    gap: 28px 15px;
+  }
+}
+
+
+/* PREVENT ACCIDENTAL HORIZONTAL SCROLL */
+@media screen and (max-width: 900px) {
+  html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  img, video, svg {
+    max-width: 100%;
+  }
+}
