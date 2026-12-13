@@ -152,3 +152,8 @@
   .product-card img { height: 195px; }
   .modal-content { padding-left: 16px; padding-right: 16px; }
 }
+@media (max-width: 600px) {
+    body {
+        background: red !important;
+    }
+}
