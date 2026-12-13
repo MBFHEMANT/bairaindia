@@ -1,264 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <meta name="theme-color" content="#faf6f0">
-  <meta name="description" content="BAIRA Premium Herbal Hair Oil — a thoughtful, Vedic-inspired hair care ritual for nourished hair and a cared-for scalp.">
-  <title>BAIRA — Premium Herbal Hair Oil</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f7f6ef" />
+  <meta name="description" content="BAIRA Premium Herbal Hair Oil — a botanical-inspired hair care ritual made with thoughtfully selected oils and herbs." />
+  <title>BAIRA India | Premium Herbal Hair Oil</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--ivory:#FAF6F0;--sand:#F2EAE0;--espresso:#231810;--bark:#5C4A3D;--green:#1E4D3B;--green2:#163b2e;--gold:#C87D32;--white:#fff;--line:rgba(35,24,16,.13);--shadow:0 22px 65px rgba(49,34,20,.13);--serif:"Playfair Display",Georgia,serif;--sans:"Plus Jakarta Sans",Arial,sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;width:100%;overflow-x:hidden;background:var(--ivory);color:var(--espresso);font-family:var(--sans);font-size:20px;line-height:1.65}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}section{width:100%;min-height:100svh;padding:80px 40px;display:flex;align-items:center;overflow:hidden}.wrap{width:100%;max-width:1240px;margin:0 auto}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--green);font-size:15px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";width:30px;height:2px;background:var(--gold)}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--serif);line-height:1.12;letter-spacing:-.035em}h1{font-size:clamp(2.6rem,8vw,4.5rem);margin:22px 0}h2{font-size:clamp(2.1rem,6vw,3.4rem);margin:16px 0 22px}h3{font-size:clamp(1.6rem,4.5vw,2.2rem);margin:0 0 12px}p{color:var(--bark);font-size:20px;line-height:1.7}.muted{color:var(--bark)}.btn{min-height:64px;width:100%;display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:15px 24px;border:0;border-radius:14px;background:var(--green);color:#fff;font-size:19px;font-weight:800;line-height:1.25;transition:transform .2s,background .2s,box-shadow .2s;box-shadow:0 10px 24px rgba(30,77,59,.18)}.btn:hover{background:var(--green2);transform:translateY(-2px);box-shadow:0 14px 30px rgba(30,77,59,.23)}.btn.secondary{background:transparent;color:var(--green);border:2px solid var(--green);box-shadow:none}.btn.secondary:hover{background:rgba(30,77,59,.07)}.btn.gold{background:var(--gold);color:#fff}.btn-row{display:grid;gap:13px}.site-header{position:sticky;top:0;z-index:50;width:100%;min-height:88px;padding:12px 40px;background:rgba(250,246,240,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{max-width:1320px;min-height:64px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;min-width:120px}.brand img{height:60px;width:auto;max-width:190px;object-fit:contain}.brand-fallback{display:none;font-family:var(--serif);font-size:35px;font-weight:800;letter-spacing:.1em;color:#079ee7}.nav-links{display:flex;align-items:center;gap:34px}.nav-links a{font-size:18px;font-weight:800;color:var(--espresso);transition:color .2s}.nav-links a:hover{color:var(--green)}.nav-order{width:auto;min-height:54px;padding:12px 22px;font-size:16px}
-    #hero{background:radial-gradient(circle at 78% 42%,#f0dfc8 0,transparent 34%),var(--ivory);min-height:calc(100svh - 88px)}.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:54px}.hero-copy{max-width:620px}.hero-copy h1 span{color:var(--green)}.hero-copy p{max-width:570px;font-size:21px}.hero-art{position:relative}.hero-art img{width:100%;max-height:650px;object-fit:contain;border-radius:28px;filter:drop-shadow(0 24px 25px rgba(67,44,19,.14))}.hero-stamps{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0}.stamp{display:flex;align-items:center;gap:10px;padding:12px 16px;border:1px solid rgba(30,77,59,.2);border-radius:999px;background:rgba(255,255,255,.7);font-size:16px;font-weight:800;color:var(--green)}.stamp b{font-size:21px}.hero-note{margin-top:16px;font-size:15px;color:#7d6a59}
-    #results{background:var(--sand)}.results-layout{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:54px}.results-copy p{max-width:520px}.results-image{width:100%;max-height:650px;object-fit:contain;border-radius:24px;box-shadow:var(--shadow);background:#fff}.highlight-list{display:grid;gap:14px;margin-top:30px}.highlight{display:flex;align-items:center;gap:15px;padding:17px 19px;border-radius:16px;background:rgba(255,255,255,.72);border:1px solid rgba(35,24,16,.08);font-size:19px;font-weight:800;color:var(--espresso)}.highlight i{width:38px;height:38px;flex:0 0 38px;border-radius:50%;display:grid;place-items:center;background:#e4eee5;color:var(--green);font-style:normal;font-size:21px}
-    #products{background:var(--ivory)}.section-intro{text-align:center;max-width:760px;margin:0 auto 46px}.section-intro p{margin-bottom:0}.product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:stretch}.product-card{min-height:760px;display:flex;flex-direction:column;padding:30px;border:1px solid var(--line);border-radius:26px;background:#fff;box-shadow:0 15px 50px rgba(49,34,20,.07)}.product-photo{height:330px;display:grid;place-items:center;overflow:hidden;border-radius:18px;background:linear-gradient(135deg,#f8f0e5,#eee1cf)}.product-photo img{height:100%;width:100%;object-fit:contain}.product-info{padding:25px 4px 0;display:flex;flex:1;flex-direction:column}.product-kicker{font-size:15px;font-weight:800;letter-spacing:.12em;color:var(--green);text-transform:uppercase}.price-line{display:flex;align-items:baseline;gap:13px;margin:8px 0 12px}.price{font-size:42px;line-height:1.1;font-weight:800;color:var(--espresso)}.old-price{font-size:22px;color:#9c8c7d;text-decoration:line-through}.pills{display:flex;flex-wrap:wrap;gap:9px;margin:7px 0 20px}.pill{padding:8px 13px;border-radius:999px;background:#edf3ed;color:var(--green);font-size:15px;font-weight:800}.pill.gold{background:#fbefdf;color:#9b5a1f}.product-actions{display:grid;gap:12px;margin-top:auto}.product-actions .btn{min-height:62px}.save-line{font-size:17px;font-weight:800;color:var(--gold);margin-bottom:8px}
-    #ritual{background:var(--green);color:#fff}.ritual-inner{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}.ritual h2,.ritual h3{color:#fff}.ritual p{color:rgba(255,255,255,.82)}.ritual .eyebrow{color:#e9bd82}.ritual .eyebrow:before{background:#e9bd82}.steps{display:grid;gap:18px}.step{display:grid;grid-template-columns:58px 1fr;gap:18px;align-items:start;padding:23px;border:1px solid rgba(255,255,255,.2);border-radius:18px;background:rgba(255,255,255,.07)}.step-num{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#e5b879;color:#2d2017;font-size:23px;font-weight:800}.step h3{font-family:var(--sans);font-size:21px;letter-spacing:0}.step p{margin:0;font-size:18px}
-    #assurance{background:#efe4d6}.assurance-wrap{text-align:center}.assurance-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:42px}.assurance-card{min-height:250px;padding:30px 22px;border-radius:22px;background:#fff;box-shadow:0 12px 35px rgba(49,34,20,.06);display:flex;flex-direction:column;align-items:center;justify-content:center}.assurance-icon{font-size:42px;margin-bottom:15px}.assurance-card h3{font-family:var(--sans);font-size:21px;letter-spacing:0}.assurance-card p{font-size:17px;margin:0}
-    #contact{background:#201910;color:#fff;min-height:75svh;padding-bottom:34px}.footer-grid{display:grid;grid-template-columns:1.2fr .8fr 1fr;gap:50px}.footer-brand img{width:190px;height:70px;object-fit:contain;object-position:left center;filter:brightness(0) invert(1)}.footer-brand p,.footer-col p{color:rgba(255,255,255,.72);font-size:18px}.footer-col h3{font-family:var(--sans);font-size:20px;letter-spacing:0;color:#e8bd83;margin-bottom:18px}.footer-links{display:grid;gap:12px}.footer-links a,.footer-contact a{font-size:18px;font-weight:700;color:#fff}.footer-links a:hover,.footer-contact a:hover{color:#e8bd83}.footer-assurance{padding:16px;border:1px solid rgba(255,255,255,.17);border-radius:15px;margin-bottom:18px;color:#fff;font-weight:700;font-size:17px}.copyright{border-top:1px solid rgba(255,255,255,.17);margin-top:55px;padding-top:22px;text-align:center;color:rgba(255,255,255,.7);font-size:15px}.developer{text-align:center;color:rgba(255,255,255,.65);font-size:11px;letter-spacing:.08em;margin-top:18px}
-    .wa-float{position:fixed;right:20px;bottom:20px;z-index:999;width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:#1fbf66;color:#fff;box-shadow:0 8px 28px rgba(0,0,0,.25);font-size:31px;border:3px solid rgba(255,255,255,.85);transition:transform .2s}.wa-float:hover{transform:scale(1.07)}.wa-float svg{width:34px;height:34px;fill:currentColor}
-    .modal-backdrop{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(22,16,11,.68);backdrop-filter:blur(5px)}.modal-backdrop.open{display:flex}.modal{position:relative;width:min(920px,100%);max-height:92svh;overflow:auto;border-radius:25px;background:var(--ivory);box-shadow:0 30px 90px rgba(0,0,0,.3);padding:35px}.modal-close{position:absolute;right:18px;top:18px;width:50px;height:50px;border:0;border-radius:50%;background:#e9dfd3;color:var(--espresso);font-size:30px;line-height:1}.modal-top{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:center;padding-right:42px}.modal-top img{width:100%;height:270px;object-fit:contain;border-radius:16px;background:#f0e4d4}.modal h2{font-size:clamp(2rem,5vw,2.8rem)}.modal-price{font-size:34px;font-weight:800}.modal-section{margin-top:27px;padding-top:22px;border-top:1px solid var(--line)}.modal-section h3{font-family:var(--sans);font-size:23px;letter-spacing:0}.modal-section p,.modal-section li{font-size:18px;line-height:1.65}.modal-section ul{padding-left:23px;color:var(--bark)}.spec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.spec{padding:14px;border-radius:13px;background:#f0e8de}.spec b{display:block;color:var(--green);font-size:15px;text-transform:uppercase;letter-spacing:.05em}.spec span{font-size:18px;font-weight:700}.shipping-box{padding:18px;border-radius:15px;background:#e8f0e8;color:var(--green);font-weight:800;font-size:18px}
-    @media(max-width:992px){section{padding:66px 28px}.hero-grid,.results-layout,.ritual-inner{grid-template-columns:1fr;gap:30px}.hero-copy{max-width:760px}.hero-art{max-width:760px;margin:0 auto}.hero-art img{max-height:500px}.results-layout{gap:34px}.results-image{max-height:540px}.ritual-inner{gap:42px}.product-card{min-height:720px}.footer-grid{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}}
-    @media(max-width:640px){body{font-size:20px}.site-header{min-height:76px;padding:8px 18px}.nav{min-height:58px;gap:10px}.brand img{height:48px;max-width:140px}.brand-fallback{font-size:29px}.nav-links{gap:14px}.nav-links a{font-size:14px}.nav-order{display:none}html{scroll-padding-top:78px}section{min-height:100svh;padding:52px 20px}.hero-grid{gap:18px}.hero-copy h1{font-size:clamp(2.6rem,11vw,3.6rem);margin:17px 0}.hero-copy p{font-size:20px}.hero-art img{max-height:440px}.hero-stamps{display:grid;gap:10px;margin:22px 0}.stamp{font-size:16px;padding:11px 14px}.eyebrow{font-size:13px}.btn{min-height:64px;font-size:19px}.results-layout{gap:25px}.results-image{max-height:440px}.highlight-list{gap:11px;margin-top:22px}.highlight{font-size:18px;padding:14px}.highlight i{width:34px;height:34px;flex-basis:34px}.section-intro{margin-bottom:28px}.product-grid{grid-template-columns:1fr;gap:22px}.product-card{min-height:0;padding:18px;border-radius:22px}.product-photo{height:300px}.product-info{padding:22px 2px 3px}.price{font-size:40px}.product-actions{margin-top:18px}.pill{font-size:14px}.ritual-inner{gap:26px}.step{grid-template-columns:48px 1fr;padding:17px;gap:13px}.step-num{width:48px;height:48px;font-size:20px}.step h3{font-size:19px}.step p{font-size:17px}.assurance-grid{grid-template-columns:1fr;gap:14px;margin-top:28px}.assurance-card{min-height:190px;padding:22px}.assurance-card p{font-size:17px}.footer-grid{grid-template-columns:1fr;gap:30px}.footer-brand{grid-column:auto}.footer-brand img{height:60px}.copyright{margin-top:35px}.wa-float{width:64px;height:64px;right:16px;bottom:16px}.modal-backdrop{padding:0;align-items:flex-end}.modal{width:100%;max-height:94svh;border-radius:24px 24px 0 0;padding:26px 20px 30px}.modal-close{right:13px;top:13px;width:48px;height:48px}.modal-top{grid-template-columns:1fr;gap:15px;padding-right:0}.modal-top img{height:220px}.modal-top-copy{padding-right:48px}.modal h2{font-size:31px;margin-bottom:8px}.modal-price{font-size:30px}.modal-section{margin-top:22px;padding-top:18px}.modal-section h3{font-size:22px}.modal-section p,.modal-section li{font-size:18px}.spec-grid{grid-template-columns:1fr 1fr}.spec{padding:12px}.spec span{font-size:16px}}
-    @media(min-width:1200px){.hero-art img{max-height:670px}.product-photo{height:360px}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="announcement">A little care for your everyday hair ritual <span>✦</span></div>
   <header class="site-header">
-    <nav class="nav" aria-label="Main navigation">
-      <a class="brand" href="#hero" aria-label="BAIRA home"><img src="logo.png" alt="BAIRA" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-fallback">BAIRA</span></a>
-      <div class="nav-links">
-        <a href="#results">Results</a><a href="#products">Products</a><a href="#contact">Contact</a>
-        <a class="btn nav-order" href="https://wa.me/918384879754?text=Hello%20BAIRA%2C%20I%20would%20like%20to%20know%20more." target="_blank" rel="noopener">Order Now</a>
-      </div>
-    </nav>
+    <a class="brand" href="#home" aria-label="BAIRA home"><img src="assets/logo.webp" alt="BAIRA" /></a>
+    <a class="header-order" href="#shop">Shop now <span>↗</span></a>
   </header>
 
-  <main>
-    <section id="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow">Rooted in care. Made for your ritual.</span>
-          <h1>Give your hair the care it <span>deserves.</span></h1>
-          <p>Meet BAIRA Premium Herbal Hair Oil — a Vedic-inspired hair care ritual created to nourish your hair, care for your scalp and bring a little more intention to every wash day.</p>
-          <div class="hero-stamps">
-            <span class="stamp"><b>🚚</b> Pan-India Free Delivery</span>
-            <span class="stamp"><b>💵</b> COD &amp; UPI Available</span>
+  <main id="home">
+    <section class="hero section-pad">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> ROOTED IN NATURE · MADE FOR YOU</p>
+        <h1>Make time for<br><em>your roots.</em></h1>
+        <p class="hero-desc">Meet BAIRA Premium Herbal Hair Oil — a thoughtful blend of nourishing oils and familiar botanicals for your hair-care ritual.</p>
+        <a class="primary-btn" href="#shop">Explore the ritual <span>↓</span></a>
+        <div class="hero-note"><span class="note-icon">✳</span><span>120 ml · Premium herbal hair oil</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap"><img src="assets/product.webp" alt="BAIRA Premium Herbal Hair Oil bottle and box" /></div>
+        <div class="image-stamp"><span>BAIRA</span><small>BOTANICAL<br>HAIR CARE</small></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Product highlights">
+      <div><span>✳</span> Herbal blend</div><i></i><div><span>✳</span> 120 ml bottle</div><i></i><div><span>✳</span> Made for your ritual</div>
+    </section>
+
+    <section class="shop-section section-pad" id="shop">
+      <div class="section-heading">
+        <p class="eyebrow">THE BAIRA EDIT</p>
+        <h2>Choose your<br><em>hair ritual.</em></h2>
+        <p>One bottle to begin. Two to keep your routine going.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card single-card">
+          <div class="product-photo"><span class="photo-tag">THE ORIGINAL</span><img src="assets/product.webp" alt="One bottle of BAIRA herbal hair oil" /></div>
+          <div class="product-info"><div class="product-title-row"><div><h3>BAIRA Herbal Hair Oil</h3><p>Single bottle · 120 ml</p></div><strong>₹299</strong></div>
+            <ul class="mini-specs"><li>✦ Premium herbal blend</li><li>✦ Daily hair-care ritual</li></ul>
+            <button class="order-btn" data-product="1 bottle of BAIRA Herbal Hair Oil (120 ml)" data-price="₹299">Order single bottle <span>↗</span></button>
           </div>
-          <a class="btn" href="#products">Shop BAIRA Hair Oil <span aria-hidden="true">&nbsp;→</span></a>
-          <div class="hero-note">Premium Herbal Hair Oil · 120 ml</div>
-        </div>
-        <div class="hero-art"><img src="product.png" alt="BAIRA Premium Herbal Hair Oil 120 ml bottle and box"></div>
-      </div>
-    </section>
-
-    <section id="results">
-      <div class="wrap results-layout">
-        <div class="results-copy">
-          <span class="eyebrow">A ritual worth making time for</span>
-          <h2>Care that starts at the roots.</h2>
-          <p>Make scalp care a regular part of your routine. BAIRA is presented as a nourishing hair oil for hair and scalp care, with a smooth-looking finish.</p>
-          <div class="highlight-list">
-            <div class="highlight"><i>✓</i><span>Helps care for hair fall concerns</span></div>
-            <div class="highlight"><i>✓</i><span>Supports a cared-for scalp</span></div>
-            <div class="highlight"><i>✓</i><span>Made for a nourished, healthy-looking finish</span></div>
+        </article>
+        <article class="product-card combo-card">
+          <div class="product-photo"><span class="photo-tag combo-tag">BETTER VALUE</span><img src="assets/product.webp" alt="BAIRA herbal hair oil combo pack" /></div>
+          <div class="product-info"><div class="product-title-row"><div><h3>BAIRA Duo Pack</h3><p>2 bottles · 120 ml each</p></div><strong>₹500</strong></div>
+            <div class="saving">Two bottles, one lovely routine.</div>
+            <button class="order-btn dark-btn" data-product="Combo pack — 2 bottles of BAIRA Herbal Hair Oil (120 ml each)" data-price="₹500">Order combo pack <span>↗</span></button>
           </div>
-          <p style="font-size:15px;margin-top:18px">Individual results vary. The visual is illustrative and is not a guarantee of results.</p>
-        </div>
-        <img class="results-image" src="results.png" alt="Before and after hair appearance comparison">
+        </article>
       </div>
+      <p class="order-note">Orders are confirmed directly on WhatsApp. Delivery charges and availability can be confirmed while ordering.</p>
     </section>
 
-    <section id="products">
-      <div class="wrap">
-        <div class="section-intro">
-          <span class="eyebrow">Choose your BAIRA ritual</span>
-          <h2>Simple care. Beautifully bottled.</h2>
-          <p>Choose one bottle to begin, or bring home the two-bottle value pack.</p>
-        </div>
-        <div class="product-grid">
-          <article class="product-card">
-            <div class="product-photo"><img src="product.png" alt="BAIRA Herbal Hair Oil single 120 ml bottle"></div>
-            <div class="product-info">
-              <div class="product-kicker">The everyday essential</div>
-              <h3>BAIRA Hair Oil — Single</h3>
-              <div class="price-line"><span class="price">₹299</span></div>
-              <div class="pills"><span class="pill">120 ml</span><span class="pill">Free Pan-India Delivery</span></div>
-              <div class="product-actions">
-                <button class="btn secondary details-btn" data-pack="single">View Details</button>
-                <a class="btn order-btn" data-pack="single" href="https://wa.me/918384879754?text=Hello%20BAIRA%2C%20I%20want%20to%20order%201%20bottle%20of%20BAIRA%20Hair%20Oil%20(120%20ml)%20for%20%E2%82%B9299." target="_blank" rel="noopener">Order Now on WhatsApp</a>
-              </div>
-            </div>
-          </article>
-          <article class="product-card">
-            <div class="product-photo"><img src="product.png" alt="BAIRA Herbal Hair Oil two bottle combo pack"></div>
-            <div class="product-info">
-              <div class="product-kicker">More care, better value</div>
-              <h3>BAIRA Hair Oil — Combo</h3>
-              <div class="price-line"><span class="price">₹500</span><span class="old-price">₹598</span></div>
-              <div class="save-line">Best Value · Save ₹98</div>
-              <div class="pills"><span class="pill">2 × 120 ml</span><span class="pill">Free Pan-India Delivery</span></div>
-              <div class="product-actions">
-                <button class="btn secondary details-btn" data-pack="combo">View Details</button>
-                <a class="btn order-btn" data-pack="combo" href="https://wa.me/918384879754?text=Hello%20BAIRA%2C%20I%20want%20to%20order%20the%202%20bottle%20combo%20of%20BAIRA%20Hair%20Oil%20(2%20x%20120%20ml)%20for%20%E2%82%B9500." target="_blank" rel="noopener">Order Now on WhatsApp</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
+    <section class="story-section">
+      <div class="story-image"><img src="assets/results.webp" alt="Before and after hair appearance comparison shared by BAIRA" /></div>
+      <div class="story-copy"><p class="eyebrow">A ROUTINE, NOT A RUSH</p><h2>Care that starts<br><em>at the roots.</em></h2><p>Make a little space in your week for a slow, mindful scalp and hair massage. Let your hair-care routine feel like time well spent.</p><a href="#shop" class="text-link">Find your BAIRA bottle <span>→</span></a><small class="disclaimer">Individual hair experiences may vary. The shared comparison image is illustrative and is not a guarantee of results.</small></div>
     </section>
 
-    <section id="ritual" class="ritual">
-      <div class="wrap ritual-inner">
-        <div>
-          <span class="eyebrow">Make it your moment</span>
-          <h2>A little time for your hair. A lot of care in every ritual.</h2>
-          <p>The product packaging does not specify a detailed application routine. Here is a simple suggested way to use hair oil; adjust it to your own hair-care routine and discontinue if irritation occurs.</p>
-        </div>
-        <div class="steps">
-          <div class="step"><div class="step-num">01</div><div><h3>Apply gently</h3><p>Part your hair and apply a comfortable amount to the scalp and along the hair.</p></div></div>
-          <div class="step"><div class="step-num">02</div><div><h3>Massage softly</h3><p>Use your fingertips to massage in gentle circular motions. Avoid scratching or vigorous rubbing.</p></div></div>
-          <div class="step"><div class="step-num">03</div><div><h3>Wash as preferred</h3><p>Leave on for a time that suits your routine, then wash out with your regular shampoo.</p></div></div>
-        </div>
+    <section class="ingredients-section section-pad" id="ingredients">
+      <div class="section-heading centered"><p class="eyebrow">WHAT GOES INTO BAIRA</p><h2>A blend of<br><em>botanical goodness.</em></h2><p>Thoughtfully listed oils, herbs and actives from the BAIRA formula.</p></div>
+      <div class="ingredient-groups">
+        <div class="ingredient-group"><div class="group-title"><span>01</span><div><h3>Base oils</h3><small>~73% · The nourishing base</small></div></div><div class="ingredient-list"><div><span>Virgin Coconut Oil</span><b>380 ml</b></div><div><span>Cold Pressed Sesame Oil</span><b>250 ml</b></div><div><span>Sweet Almond Oil</span><b>70 ml</b></div><div><span>Black Seed (Kalonji) Oil</span><b>50 ml</b></div></div></div>
+        <div class="ingredient-group"><div class="group-title"><span>02</span><div><h3>Herbal powders</h3><small>~24% · A botanical mix</small></div></div><div class="ingredient-list"><div><span>Bhringraj</span><b>25 g</b></div><div><span>Amla</span><b>25 g</b></div><div><span>Ber (Bair) Leaf</span><b>30 g</b></div><div><span>Brahmi</span><b>20 g</b></div><div><span>Methi</span><b>15 g</b></div><div><span>Hibiscus</span><b>15 g</b></div><div><span>Curry Leaf</span><b>15 g</b></div><div><span>Neem</span><b>15 g</b></div><div><span>Jatamansi</span><b>10 g</b></div></div></div>
+        <div class="ingredient-group"><div class="group-title"><span>03</span><div><h3>Actives</h3><small>~3% · Finishing touches</small></div></div><div class="ingredient-list"><div><span>Rosemary Essential Oil</span><b>10 ml</b></div><div><span>Lavender Essential Oil</span><b>8 ml</b></div><div><span>Natural Vitamin E</span><b>12 ml</b></div></div></div>
       </div>
+      <p class="formula-note">Ingredient quantities shown as provided in the BAIRA formula breakdown.</p>
     </section>
 
-    <section id="assurance">
-      <div class="wrap assurance-wrap">
-        <span class="eyebrow">The BAIRA promise</span>
-        <h2>Good care. Clear ordering.</h2>
-        <p>Everything you need to place your order with confidence.</p>
-        <div class="assurance-grid">
-          <div class="assurance-card"><div class="assurance-icon">🚚</div><h3>Free Pan-India Delivery</h3><p>Delivery available across India.</p></div>
-          <div class="assurance-card"><div class="assurance-icon">💳</div><h3>COD &amp; UPI Accepted</h3><p>Choose a convenient payment option.</p></div>
-          <div class="assurance-card"><div class="assurance-icon">💬</div><h3>Order on WhatsApp</h3><p>Message BAIRA directly to place your order.</p></div>
-        </div>
-      </div>
+    <section class="ritual-section">
+      <div class="ritual-inner"><p class="eyebrow">YOUR MOMENT OF CARE</p><h2>Slow down.<br><em>Oil up. Feel good.</em></h2><p>Bring a little intention to your hair-care routine with BAIRA Premium Herbal Hair Oil.</p><a class="light-btn" href="#shop">Shop BAIRA <span>↗</span></a></div>
+      <div class="ritual-leaf">✳</div>
+    </section>
+
+    <section class="connect-section section-pad">
+      <p class="eyebrow">LET'S STAY CONNECTED</p><h2>We'd love to<br><em>hear from you.</em></h2>
+      <p>Questions about BAIRA or ready to place an order? Say hello on WhatsApp or follow along on Instagram.</p>
+      <a class="contact-link" href="https://www.instagram.com/bairaindia/" target="_blank" rel="noopener"><span class="social-icon">◎</span><span><small>FOLLOW OUR JOURNEY</small><b>@bairaindia</b></span><span class="arrow">↗</span></a>
+      <a class="contact-link" href="https://wa.me/918384879754" target="_blank" rel="noopener"><span class="social-icon">◉</span><span><small>CHAT WITH US</small><b>+91 83848 79754</b></span><span class="arrow">↗</span></a>
     </section>
   </main>
 
-  <footer id="contact">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="#hero"><img src="logo.png" alt="BAIRA logo" onerror="this.style.display='none'"></a>
-          <p>BAIRA Premium Herbal Hair Oil.<br>Rooted in tradition, made for your everyday hair-care ritual.</p>
-        </div>
-        <div class="footer-col">
-          <h3>Quick Links</h3>
-          <div class="footer-links"><a href="#results">Results</a><a href="#products">Products</a><a href="https://wa.me/918384879754?text=Hello%20BAIRA%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a></div>
-        </div>
-        <div class="footer-col footer-contact">
-          <h3>We're here to help</h3>
-          <div class="footer-assurance">🚚 Pan-India Free Delivery<br>💵 COD &amp; UPI Available</div>
-          <p>WhatsApp</p><a href="https://wa.me/918384879754" target="_blank" rel="noopener">+91 8384879754</a>
-          <p style="margin:14px 0 2px">Instagram</p><a href="https://instagram.com/bairaindia" target="_blank" rel="noopener">@bairaindia</a>
-        </div>
-      </div>
-      <div class="copyright">© 2026 BAIRA India. All Rights Reserved.</div>
-      <div class="developer">developed by rh develops</div>
-    </div>
-  </footer>
+  <footer class="site-footer"><a href="#home" class="footer-brand">BAIRA<span>✳</span></a><p>Rooted in nature. Made for your ritual.</p><div class="footer-bottom"><span>© <span id="year"></span> BAIRA India</span><span class="developer">Developed by RH Develops</span></div></footer>
 
-  <a class="wa-float" href="https://wa.me/918384879754?text=Hello%20BAIRA%2C%20I%20would%20like%20to%20know%20more." target="_blank" rel="noopener" aria-label="Chat with BAIRA on WhatsApp">
-    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M19.11 17.21c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.09 4.49.71.31 1.27.5 1.7.64.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35M16.03 3C8.85 3 3.01 8.83 3.01 16c0 2.29.6 4.52 1.74 6.49L3 29l6.68-1.75A12.96 12.96 0 0 0 16.03 29C23.2 29 29.04 23.17 29.04 16S23.2 3 16.03 3m0 23.65c-2.04 0-4.04-.55-5.78-1.59l-.41-.24-3.96 1.04 1.06-3.86-.27-.42A10.6 10.6 0 0 1 5.4 16c0-5.87 4.77-10.64 10.63-10.64S26.66 10.13 26.66 16s-4.77 10.65-10.63 10.65"/></svg>
-  </a>
-
-  <div class="modal-backdrop" id="detailsModal" aria-hidden="true">
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="modal-close" id="modalClose" aria-label="Close product details">×</button>
-      <div class="modal-top">
-        <img src="product.png" alt="BAIRA Premium Herbal Hair Oil">
-        <div class="modal-top-copy">
-          <span class="eyebrow">Premium Herbal Hair Oil</span>
-          <h2 id="modalTitle">BAIRA Hair Oil</h2>
-          <div class="modal-price" id="modalPrice">₹299</div>
-          <p id="modalPack" style="margin:4px 0 0">Single bottle · 120 ml</p>
-        </div>
-      </div>
-      <div class="modal-section">
-        <h3>Key Benefits</h3>
-        <ul><li>Designed to nourish hair.</li><li>Helps care for the scalp.</li><li>Packaging highlights hair fall prevention and dandruff control benefits.</li></ul>
-      </div>
-      <div class="modal-section">
-        <h3>Specifications</h3>
-        <div class="spec-grid">
-          <div class="spec"><b>Net Volume</b><span id="specVolume">120 ml</span></div>
-          <div class="spec"><b>Shelf Life</b><span>Not stated on supplied pack image</span></div>
-          <div class="spec"><b>Hair Type</b><span>Not specified on supplied pack image</span></div>
-          <div class="spec"><b>Texture</b><span>Oil</span></div>
-        </div>
-      </div>
-      <div class="modal-section">
-        <h3>How to Use</h3>
-        <p>Suggested use: apply a comfortable amount to the scalp and hair, massage gently with fingertips, leave on according to your routine, then wash out with shampoo. The supplied packaging image does not provide a specific usage schedule.</p>
-      </div>
-      <div class="modal-section">
-        <h3>Shipping &amp; Payment</h3>
-        <div class="shipping-box">🚚 Pan-India Free Delivery &nbsp; • &nbsp; COD &amp; UPI Accepted</div>
-      </div>
-      <div class="modal-section"><a class="btn" id="modalOrder" href="https://wa.me/918384879754" target="_blank" rel="noopener">Order Now on WhatsApp</a></div>
-    </div>
-  </div>
-
-  <script>
-    (() => {
-      const modal = document.getElementById('detailsModal');
-      const closeButton = document.getElementById('modalClose');
-      const modalTitle = document.getElementById('modalTitle');
-      const modalPrice = document.getElementById('modalPrice');
-      const modalPack = document.getElementById('modalPack');
-      const specVolume = document.getElementById('specVolume');
-      const modalOrder = document.getElementById('modalOrder');
-      const packs = {
-        single: {
-          title: 'BAIRA Hair Oil — Single',
-          price: '₹299',
-          pack: 'Single bottle · 120 ml',
-          volume: '120 ml',
-          url: 'https://wa.me/918384879754?text=Hello%20BAIRA%2C%20I%20want%20to%20order%201%20bottle%20of%20BAIRA%20Hair%20Oil%20(120%20ml)%20for%20%E2%82%B9299.'
-        },
-        combo: {
-          title: 'BAIRA Hair Oil — Combo',
-          price: '₹500',
-          pack: 'Combo pack · 2 × 120 ml bottles',
-          volume: '2 × 120 ml',
-          url: 'https://wa.me/918384879754?text=Hello%20BAIRA%2C%20I%20want%20to%20order%20the%202%20bottle%20combo%20of%20BAIRA%20Hair%20Oil%20(2%20x%20120%20ml)%20for%20%E2%82%B9500.'
-        }
-      };
-      function openDetails(packName) {
-        const pack = packs[packName] || packs.single;
-        modalTitle.textContent = pack.title;
-        modalPrice.textContent = pack.price;
-        modalPack.textContent = pack.pack;
-        specVolume.textContent = pack.volume;
-        modalOrder.href = pack.url;
-        modal.classList.add('open');
-        modal.setAttribute('aria-hidden', 'false');
-        document.body.style.overflow = 'hidden';
-        closeButton.focus();
-      }
-      function closeDetails() {
-        modal.classList.remove('open');
-        modal.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = '';
-      }
-      document.querySelectorAll('.details-btn').forEach(button => {
-        button.addEventListener('click', () => openDetails(button.dataset.pack));
-      });
-      closeButton.addEventListener('click', closeDetails);
-      modal.addEventListener('click', event => { if (event.target === modal) closeDetails(); });
-      document.addEventListener('keydown', event => { if (event.key === 'Escape' && modal.classList.contains('open')) closeDetails(); });
-      document.querySelectorAll('a[href^="#"]').forEach(link => {
-        link.addEventListener('click', event => {
-          const target = document.querySelector(link.getAttribute('href'));
-          if (target) { event.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
-        });
-      });
-    })();
-  </script>
+  <a class="whatsapp-float" href="https://wa.me/918384879754?text=Hi%20BAIRA%2C%20I%27d%20like%20to%20know%20more%20about%20your%20hair%20oil." target="_blank" rel="noopener" aria-label="Chat with BAIRA on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.36L3.3 28.9l6.7-1.75A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.9 0-3.75-.5-5.38-1.47l-.39-.23-3.98 1.04 1.06-3.87-.25-.4a10.4 10.4 0 1 1 8.94 4.93Zm5.7-7.8c-.31-.16-1.85-.91-2.14-1.02-.29-.1-.5-.16-.71.16-.21.31-.82 1.02-1 1.23-.18.21-.37.23-.68.08-.31-.16-1.31-.48-2.5-1.53-.92-.82-1.54-1.83-1.72-2.14-.18-.31-.02-.48.14-.64.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.7-.97-2.33-.26-.61-.52-.53-.71-.54h-.61c-.21 0-.55.08-.84.39-.29.31-1.1 1.07-1.1 2.61s1.13 3.03 1.29 3.24c.16.21 2.22 3.39 5.38 4.75.75.32 1.34.52 1.8.66.76.24 1.45.2 2 .12.61-.09 1.85-.76 2.11-1.49.26-.73.26-1.36.18-1.49-.08-.13-.29-.21-.6-.37Z"/></svg></a>
+  <script src="script.js"></script>
 </body>
 </html>
