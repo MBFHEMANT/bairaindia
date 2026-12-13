@@ -70,3 +70,94 @@ img, svg, video {
   .footer-main { grid-template-columns: minmax(0, 1fr); }
   .results-caption { font-size: 6px; letter-spacing: .6px; }
 }
+
+
+/* TYPOGRAPHY REFINEMENT — clearer reading, especially on small screens */
+@media (min-width: 601px) {
+  .announcement { font-size: 11px; }
+  .nav-links { font-size: 13px; }
+  .header-cta, .button { font-size: 12px; }
+  .eyebrow { font-size: 11px; }
+  .hero-text { font-size: 16px; }
+  .text-link { font-size: 12px; }
+  .hero-points b { font-size: 13px; }
+  .hero-points small { font-size: 10px; }
+  .trust-strip { font-size: 11px; }
+  .section-heading > p:last-child { font-size: 14px; }
+  .results-caption { font-size: 10px; }
+  .product-tag, .product-kicker { font-size: 9px; }
+  .product-desc { font-size: 12px; line-height: 1.6; }
+  .volume, .price-row span { font-size: 10px; }
+  .details-toggle { font-size: 11px; }
+  .details-panel { font-size: 11px; }
+  .secure-note { font-size: 11px; }
+  .about-copy > p:not(.eyebrow) { font-size: 14px; }
+  .feature-list b { font-size: 12px; }
+  .feature-list small { font-size: 11px; }
+  .delivery-perks p { font-size: 12px; }
+  .footer-brand p, .footer-order > p:not(.footer-label) { font-size: 11px; }
+  .footer-label { font-size: 9px; }
+  .footer-main a:not(.button) { font-size: 11px; }
+  .footer-bottom { font-size: 10px; }
+}
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  .announcement { min-height: 34px; height: auto; padding: 8px 12px; font-size: 9px; line-height: 1.4; text-align: center; }
+  .nav-links { font-size: 15px; }
+  .header-cta { font-size: 12px; }
+  .hero { padding-top: 43px; }
+  .hero .eyebrow, .eyebrow { font-size: 11px; letter-spacing: 1.5px; }
+  .hero h1 { font-size: clamp(47px, 12vw, 57px); line-height: 1.08; }
+  .hero-text { font-size: 16px; line-height: 1.75; max-width: 100%; margin: 18px 0 24px; }
+  .button { font-size: 13px; padding: 16px 18px; }
+  .text-link { font-size: 13px; }
+  .hero-points { margin-top: 32px; gap: 9px; }
+  .hero-points b { font-size: 12px; }
+  .hero-points small { font-size: 10px; line-height: 1.35; }
+  .trust-strip { font-size: 11px; line-height: 1.5; gap: 13px 20px; }
+  .results { padding-top: 68px; padding-bottom: 68px; }
+  .section-heading .eyebrow { font-size: 11px; }
+  .section-heading h2 { font-size: clamp(39px, 10vw, 47px); line-height: 1.12; }
+  .section-heading > p:last-child { font-size: 15px; line-height: 1.7; padding: 0 5px; }
+  .results-caption { font-size: 9px; line-height: 1.5; letter-spacing: .5px; gap: 10px; }
+  .shop-section { padding: 68px 0; }
+  .product-card { padding: 13px; }
+  .product-photo { height: clamp(245px, 72vw, 310px); }
+  .product-tag { font-size: 10px; padding: 8px 11px; }
+  .product-info { padding: 21px 9px 10px; }
+  .product-kicker { font-size: 10px; letter-spacing: 1.2px; }
+  .product-title-row h3 { font-size: 29px; }
+  .volume { font-size: 11px; padding: 8px 10px; }
+  .product-desc { font-size: 14px; line-height: 1.65; }
+  .price-row strong { font-size: 30px; }
+  .price-row span { font-size: 11px; }
+  .details-toggle { font-size: 13px; padding: 17px 0 10px; }
+  .details-panel { font-size: 13px; line-height: 1.7; }
+  .details-panel p { margin: 8px 0; }
+  .secure-note { font-size: 12px; line-height: 1.6; padding: 0 8px; }
+  .about { gap: 30px; }
+  .about h2 { font-size: clamp(40px, 10vw, 47px); line-height: 1.12; }
+  .about-copy > p:not(.eyebrow) { font-size: 15px; line-height: 1.75; }
+  .feature-list > div { gap: 14px; padding: 15px 0; }
+  .feature-list > div > span { font-size: 12px; }
+  .feature-list b { font-size: 13px; }
+  .feature-list small { font-size: 12px; line-height: 1.5; }
+  .delivery-inner h2 { font-size: clamp(38px, 10vw, 45px); line-height: 1.12; }
+  .delivery-perks { gap: 15px; }
+  .delivery-perks p { font-size: 14px; line-height: 1.5; }
+  .footer-main { gap: 30px 18px; }
+  .footer-brand p, .footer-order > p:not(.footer-label) { font-size: 12px; line-height: 1.7; }
+  .footer-label { font-size: 10px; margin-bottom: 15px; }
+  .footer-main a:not(.button) { font-size: 12px; line-height: 1.5; }
+  .footer-bottom { font-size: 10px; line-height: 1.5; }
+  .whatsapp-float { width: 56px; height: 56px; }
+}
+@media (max-width: 380px) {
+  .hero h1 { font-size: 45px; }
+  .hero-points b { font-size: 11px; }
+  .hero-points small { font-size: 9px; }
+  .section-heading h2 { font-size: 39px; }
+  .product-title-row h3 { font-size: 26px; }
+  .results-caption { font-size: 8px; }
+  .footer-main { grid-template-columns: 1fr 1fr; }
+}
