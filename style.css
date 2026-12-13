@@ -14,3 +14,141 @@
     @media(max-width:760px){.container{width:min(100% - 30px,560px)}.nav{height:68px}.brand img{width:112px}.menu-toggle{display:block}.navlinks{display:none;position:absolute;left:15px;right:15px;top:68px;padding:17px;background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:0}.navlinks.show{display:flex}.navlinks a{padding:12px 8px}.nav-cta{display:none}.hero{padding:47px 0 50px}.hero-grid{grid-template-columns:1fr;gap:18px}.hero-copy{font-size:1rem}.hero-visual{min-height:350px;max-height:390px}.hero-orbit{width:310px}.hero-product{max-height:370px;width:100%}.hero-stamp{right:3px;bottom:15px}.trust-row{gap:8px}.trust{font-size:.72rem;padding:8px 10px}section{padding:62px 0}.result-grid{grid-template-columns:1fr;gap:30px}.result-copy{order:-1}.product-grid{grid-template-columns:1fr;max-width:440px}.product-card{padding:19px}.product-card img{height:225px}.promise-grid{grid-template-columns:1fr;gap:25px}.footer-grid{grid-template-columns:1fr 1fr;gap:28px}.footer-about{grid-column:1/-1}.modal{grid-template-columns:1fr;max-height:92vh}.modal-image{min-height:230px;padding:14px}.modal-image img{max-height:245px}.modal-content{padding:25px 22px}.modal-close{position:sticky;float:right;margin:10px 10px -48px 0;z-index:2}.footer-bottom{display:block}.footer-bottom span{display:block;margin:5px 0}}
     @media(max-width:390px){.card-actions{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.footer-about{grid-column:auto}h1{font-size:2.55rem}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+
+/* =========================================================
+   BAIRA RESPONSIVE REFINEMENT — mobile-first overrides
+   Keeps the spacious desktop design while making phones feel
+   intentionally designed, not like a scaled-down desktop.
+   ========================================================= */
+@media (max-width: 900px) {
+  html { scroll-padding-top: 76px; }
+  .container { width: min(100% - 36px, 680px); }
+  .nav { height: 70px; gap: 14px; }
+  .brand img { width: 124px; height: 46px; }
+  .navlinks { display: none; }
+  .navlinks.show {
+    display: flex;
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 18px;
+    right: 18px;
+    z-index: 25;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 9px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 17px;
+    box-shadow: var(--shadow);
+  }
+  .navlinks a { padding: 14px 13px; font-size: 1rem; border-radius: 10px; }
+  .navlinks a:active { background: #f3efe5; }
+  .nav-cta { display: none; }
+  .menu-toggle {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    font-size: 1.35rem;
+    border-radius: 13px;
+  }
+
+  .hero { padding: 38px 0 42px; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .hero-grid > div:first-child { max-width: 620px; }
+  h1 { font-size: clamp(2.55rem, 8vw, 3.8rem); line-height: 1.04; margin: 13px 0 15px; }
+  .hero-copy { max-width: 600px; font-size: 1.02rem; line-height: 1.7; margin-bottom: 18px; }
+  .trust-row { margin: 18px 0 22px; gap: 9px; }
+  .trust { font-size: .82rem; padding: 9px 12px; }
+  .hero-grid .btn { min-height: 52px; padding: 14px 23px; }
+  .hero-visual { min-height: 0; max-height: none; height: auto; aspect-ratio: 1.08 / 1; margin: 2px auto 0; width: 100%; max-width: 560px; }
+  .hero-orbit { width: 82%; }
+  .hero-product { width: 90%; max-height: 100%; height: 100%; object-fit: contain; }
+  .hero-stamp { right: 2%; bottom: 5%; font-size: .78rem; padding: 11px 14px; }
+
+  section { padding: 58px 0; }
+  .result-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .result-frame { order: 0; padding: 8px; border-radius: 19px; }
+  .result-frame img { border-radius: 12px; }
+  .result-copy { order: 1; }
+  .result-copy h2 { font-size: clamp(2rem, 7vw, 2.7rem); }
+  .result-copy p { font-size: .98rem; line-height: 1.7; }
+  .result-points { margin: 18px 0; }
+
+  .section-head { margin-bottom: 27px; }
+  .section-head h2 { font-size: clamp(2rem, 7vw, 2.7rem); }
+  .section-head p { font-size: .96rem; }
+  .product-grid { grid-template-columns: minmax(0, 1fr); width: 100%; max-width: 520px; gap: 19px; }
+  .product-card { padding: 17px; border-radius: 21px; }
+  .product-card img { height: clamp(210px, 62vw, 300px); }
+  .product-card h3 { font-size: 1.55rem; margin-top: 16px; }
+  .pack { font-size: .93rem; }
+  .price { font-size: 2.15rem; }
+  .delivery { font-size: .78rem; margin-bottom: 11px; }
+  .card-actions { grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 9px; }
+  .card-actions .btn { min-height: 50px; padding: 12px 14px; font-size: .91rem; }
+
+  .promise { padding: 39px 0; }
+  .promise-grid { grid-template-columns: minmax(0, 1fr); gap: 23px; }
+  .promise-item { padding: 0 10px; }
+  .promise-item h3 { font-size: 1.05rem; }
+  .promise-item p { font-size: .9rem; }
+  .contact { padding: 48px 0; }
+  .contact-panel { padding: 32px 20px; border-radius: 21px; }
+  .contact h2 { font-size: clamp(2rem, 7vw, 2.6rem); }
+  .contact-panel .btn { width: 100%; max-width: 360px; }
+
+  footer { padding: 40px 0 15px; }
+  .footer-grid { grid-template-columns: minmax(0, 1fr); gap: 25px; padding-bottom: 25px; }
+  .footer-about { grid-column: auto; }
+  .footer-about p { max-width: 420px; font-size: .93rem; }
+  .footer-col h3 { font-size: 1rem; margin-bottom: 10px; }
+  .footer-links { gap: 11px; font-size: .93rem; }
+  .footer-bottom { display: flex; flex-direction: column; gap: 5px; font-size: .78rem; }
+
+  .wa-float { width: 54px; height: 54px; right: 15px; bottom: max(16px, env(safe-area-inset-bottom)); }
+  .modal-backdrop { padding: 10px; align-items: flex-end; }
+  .modal { width: 100%; max-height: 94dvh; grid-template-columns: minmax(0, 1fr); border-radius: 22px 22px 12px 12px; }
+  .modal-image { min-height: 0; height: 210px; padding: 12px; }
+  .modal-image img { height: 100%; max-height: 190px; }
+  .modal-content { padding: 20px 20px 24px; }
+  .modal-content h2 { font-size: 1.8rem; }
+  .modal-close { position: absolute; top: 10px; right: 10px; float: none; margin: 0; width: 42px; height: 42px; z-index: 3; }
+  .modal-content .btn { min-height: 53px; }
+}
+
+@media (max-width: 480px) {
+  .container { width: calc(100% - 32px); }
+  .topline { padding: 7px 10px; font-size: .68rem; letter-spacing: .025em; }
+  .nav { height: 64px; }
+  .brand img { width: 112px; height: 42px; }
+  .menu-toggle { width: 43px; height: 43px; }
+  .hero { padding: 30px 0 34px; }
+  .eyebrow { font-size: .66rem; letter-spacing: .11em; }
+  h1 { font-size: clamp(2.35rem, 10.2vw, 3rem); }
+  .hero-copy { font-size: .96rem; line-height: 1.65; }
+  .trust-row { display: grid; grid-template-columns: 1fr; justify-items: start; gap: 8px; }
+  .trust { font-size: .78rem; }
+  .hero-visual { aspect-ratio: 1 / .94; max-width: 440px; }
+  .hero-stamp { font-size: .7rem; padding: 9px 11px; }
+  section { padding: 47px 0; }
+  .result-copy h2, .section-head h2, .contact h2 { font-size: 2rem; }
+  .result-copy p { font-size: .93rem; }
+  .product-card { padding: 15px; }
+  .product-card img { height: 225px; }
+  .card-actions { grid-template-columns: 1fr; }
+  .card-actions .btn { width: 100%; }
+  .popular { top: 12px; right: 12px; font-size: .65rem; }
+  .contact-panel { padding: 28px 17px; }
+  .wa-float { width: 51px; height: 51px; }
+}
+
+@media (max-width: 360px) {
+  .container { width: calc(100% - 26px); }
+  .hero-grid .btn { width: 100%; }
+  .product-card img { height: 195px; }
+  .modal-content { padding-left: 16px; padding-right: 16px; }
+}
