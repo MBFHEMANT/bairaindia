@@ -2,97 +2,267 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#f7f6ef" />
-  <meta name="description" content="BAIRA Premium Herbal Hair Oil — a botanical-inspired hair care ritual made with thoughtfully selected oils and herbs." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BAIRA India | Premium Herbal Hair Oil</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="BAIRA Premium Herbal Hair Oil — a thoughtful blend of nourishing oils and familiar botanicals for your everyday hair-care ritual." />
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="announcement">A little care for your everyday hair ritual <span>✦</span></div>
+
+  <div class="announcement">
+    A little care for your everyday hair ritual <span>✦</span>
+  </div>
+
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="BAIRA home"><img src="assets/logo.webp" alt="BAIRA" /></a>
-    <a class="header-order" href="#shop">Shop now <span>↗</span></a>
+    <a href="#" class="brand" aria-label="BAIRA Home">
+      <img src="assets/logo.webp" alt="BAIRA" />
+    </a>
+    <a href="#shop" class="header-order">Shop now <span>↗</span></a>
   </header>
 
-  <main id="home">
-    <section class="hero section-pad">
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> ROOTED IN NATURE · MADE FOR YOU</p>
-        <h1>Make time for<br><em>your roots.</em></h1>
-        <p class="hero-desc">Meet BAIRA Premium Herbal Hair Oil — a thoughtful blend of nourishing oils and familiar botanicals for your hair-care ritual.</p>
-        <a class="primary-btn" href="#shop">Explore the ritual <span>↓</span></a>
-        <div class="hero-note"><span class="note-icon">✳</span><span>120 ml · Premium herbal hair oil</span></div>
+        <p class="eyebrow"><span class="eyebrow-line"></span>ROOTED IN NATURE · MADE FOR YOU</p>
+        <h1>Make time for <em>your roots.</em></h1>
+        <p class="hero-desc">
+          Meet BAIRA Premium Herbal Hair Oil — a thoughtful blend of nourishing oils and familiar botanicals for your hair-care ritual.
+        </p>
+        <a href="#shop" class="primary-btn">
+          Explore the ritual <span>↓</span>
+        </a>
+        <div class="hero-note">
+          <span class="note-icon">✳</span>
+          <span>120 ml · Premium herbal hair oil</span>
+        </div>
       </div>
-      <div class="hero-visual">
-        <div class="hero-image-wrap"><img src="assets/product.webp" alt="BAIRA Premium Herbal Hair Oil bottle and box" /></div>
-        <div class="image-stamp"><span>BAIRA</span><small>BOTANICAL<br>HAIR CARE</small></div>
-      </div>
+
+      <figure class="hero-visual">
+        <div class="hero-image-wrap">
+          <img src="assets/product.webp" alt="BAIRA Premium Herbal Hair Oil bottle and box" />
+        </div>
+        <figcaption class="image-stamp" aria-hidden="true">
+          <span>BAIRA</span>
+          <small>BOTANICAL<br />HAIR CARE</small>
+        </figcaption>
+      </figure>
     </section>
 
+    <!-- TRUST STRIP -->
     <section class="trust-strip" aria-label="Product highlights">
-      <div><span>✳</span> Herbal blend</div><i></i><div><span>✳</span> 120 ml bottle</div><i></i><div><span>✳</span> Made for your ritual</div>
+      <div><span>✳</span> Herbal blend</div>
+      <i></i>
+      <div><span>✳</span> 120 ml bottle</div>
+      <i></i>
+      <div><span>✳</span> Made for your ritual</div>
     </section>
 
-    <section class="shop-section section-pad" id="shop">
+    <!-- SHOP SECTION -->
+    <section id="shop" class="shop-section section-pad">
       <div class="section-heading">
-        <p class="eyebrow">THE BAIRA EDIT</p>
-        <h2>Choose your<br><em>hair ritual.</em></h2>
+        <p class="eyebrow"><span class="eyebrow-line"></span>THE BAIRA EDIT</p>
+        <h2>Choose your <em>hair ritual.</em></h2>
         <p>One bottle to begin. Two to keep your routine going.</p>
       </div>
+
       <div class="product-grid">
-        <article class="product-card single-card">
-          <div class="product-photo"><span class="photo-tag">THE ORIGINAL</span><img src="assets/product.webp" alt="One bottle of BAIRA herbal hair oil" /></div>
-          <div class="product-info"><div class="product-title-row"><div><h3>BAIRA Herbal Hair Oil</h3><p>Single bottle · 120 ml</p></div><strong>₹299</strong></div>
-            <ul class="mini-specs"><li>✦ Premium herbal blend</li><li>✦ Daily hair-care ritual</li></ul>
-            <button class="order-btn" data-product="1 bottle of BAIRA Herbal Hair Oil (120 ml)" data-price="₹299">Order single bottle <span>↗</span></button>
+        <!-- SINGLE BOTTLE -->
+        <article class="product-card">
+          <div class="product-photo">
+            <span class="photo-tag">THE ORIGINAL</span>
+            <img src="assets/product.webp" alt="One bottle of BAIRA herbal hair oil" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <div class="product-title-row">
+              <div>
+                <h3>BAIRA Herbal Hair Oil</h3>
+                <p>Single bottle · 120 ml</p>
+              </div>
+              <strong>₹299</strong>
+            </div>
+            <ul class="mini-specs">
+              <li>✦ Premium herbal blend</li>
+              <li>✦ Daily hair-care ritual</li>
+            </ul>
+            <button type="button" class="order-btn" data-product="BAIRA Herbal Hair Oil (Single Bottle - 120 ml)" data-price="₹299">
+              Order single bottle <span>↗</span>
+            </button>
           </div>
         </article>
-        <article class="product-card combo-card">
-          <div class="product-photo"><span class="photo-tag combo-tag">BETTER VALUE</span><img src="assets/product.webp" alt="BAIRA herbal hair oil combo pack" /></div>
-          <div class="product-info"><div class="product-title-row"><div><h3>BAIRA Duo Pack</h3><p>2 bottles · 120 ml each</p></div><strong>₹500</strong></div>
-            <div class="saving">Two bottles, one lovely routine.</div>
-            <button class="order-btn dark-btn" data-product="Combo pack — 2 bottles of BAIRA Herbal Hair Oil (120 ml each)" data-price="₹500">Order combo pack <span>↗</span></button>
+
+        <!-- DUO PACK -->
+        <article class="product-card">
+          <div class="product-photo">
+            <span class="photo-tag combo-tag">BETTER VALUE</span>
+            <img src="assets/combo.png" alt="BAIRA herbal hair oil combo pack" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <div class="product-title-row">
+              <div>
+                <h3>BAIRA Duo Pack</h3>
+                <p>2 bottles · 120 ml each</p>
+              </div>
+              <strong>₹500</strong>
+            </div>
+            <p class="saving">Two bottles, one lovely routine.</p>
+            <button type="button" class="order-btn dark-btn" data-product="BAIRA Duo Pack (2 Bottles x 120 ml)" data-price="₹500">
+              Order combo pack <span>↗</span>
+            </button>
           </div>
         </article>
       </div>
-      <p class="order-note">Orders are confirmed directly on WhatsApp. Delivery charges and availability can be confirmed while ordering.</p>
-    </section>
 
+      <p class="order-note">
+        Orders are confirmed directly on WhatsApp. Delivery charges and availability can be confirmed while ordering.
+      </p>
+    </section>
+    <!-- STORY / RESULTS SECTION -->
     <section class="story-section">
-      <div class="story-image"><img src="assets/results.webp" alt="Before and after hair appearance comparison shared by BAIRA" /></div>
-      <div class="story-copy"><p class="eyebrow">A ROUTINE, NOT A RUSH</p><h2>Care that starts<br><em>at the roots.</em></h2><p>Make a little space in your week for a slow, mindful scalp and hair massage. Let your hair-care routine feel like time well spent.</p><a href="#shop" class="text-link">Find your BAIRA bottle <span>→</span></a><small class="disclaimer">Individual hair experiences may vary. The shared comparison image is illustrative and is not a guarantee of results.</small></div>
-    </section>
-
-    <section class="ingredients-section section-pad" id="ingredients">
-      <div class="section-heading centered"><p class="eyebrow">WHAT GOES INTO BAIRA</p><h2>A blend of<br><em>botanical goodness.</em></h2><p>Thoughtfully listed oils, herbs and actives from the BAIRA formula.</p></div>
-      <div class="ingredient-groups">
-        <div class="ingredient-group"><div class="group-title"><span>01</span><div><h3>Base oils</h3><small>~73% · The nourishing base</small></div></div><div class="ingredient-list"><div><span>Virgin Coconut Oil</span><b>380 ml</b></div><div><span>Cold Pressed Sesame Oil</span><b>250 ml</b></div><div><span>Sweet Almond Oil</span><b>70 ml</b></div><div><span>Black Seed (Kalonji) Oil</span><b>50 ml</b></div></div></div>
-        <div class="ingredient-group"><div class="group-title"><span>02</span><div><h3>Herbal powders</h3><small>~24% · A botanical mix</small></div></div><div class="ingredient-list"><div><span>Bhringraj</span><b>25 g</b></div><div><span>Amla</span><b>25 g</b></div><div><span>Ber (Bair) Leaf</span><b>30 g</b></div><div><span>Brahmi</span><b>20 g</b></div><div><span>Methi</span><b>15 g</b></div><div><span>Hibiscus</span><b>15 g</b></div><div><span>Curry Leaf</span><b>15 g</b></div><div><span>Neem</span><b>15 g</b></div><div><span>Jatamansi</span><b>10 g</b></div></div></div>
-        <div class="ingredient-group"><div class="group-title"><span>03</span><div><h3>Actives</h3><small>~3% · Finishing touches</small></div></div><div class="ingredient-list"><div><span>Rosemary Essential Oil</span><b>10 ml</b></div><div><span>Lavender Essential Oil</span><b>8 ml</b></div><div><span>Natural Vitamin E</span><b>12 ml</b></div></div></div>
+      <div class="story-image">
+        <img src="assets/results.webp" alt="Before and after hair appearance comparison shared by BAIRA" loading="lazy" />
       </div>
-      <p class="formula-note">Ingredient quantities shown as provided in the BAIRA formula breakdown.</p>
+      <div class="story-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span>A ROUTINE, NOT A RUSH</p>
+        <h2>Care that starts <em>at the roots.</em></h2>
+        <p>
+          Make a little space in your week for a slow, mindful scalp and hair massage. Let your hair-care routine feel like time well spent.
+        </p>
+        <a href="#shop" class="text-link">Find your BAIRA bottle <span>→</span></a>
+        <small class="disclaimer">
+          Individual hair experiences may vary. The shared comparison image is illustrative and is not a guarantee of results.
+        </small>
+      </div>
     </section>
 
+    <!-- INGREDIENTS SECTION -->
+    <section id="ingredients" class="ingredients-section section-pad">
+      <div class="section-heading centered">
+        <p class="eyebrow"><span class="eyebrow-line"></span>WHAT GOES INTO BAIRA</p>
+        <h2>A blend of <em>botanical goodness.</em></h2>
+        <p>Thoughtfully listed oils, herbs and actives from the BAIRA formula.</p>
+      </div>
+
+      <div class="ingredient-groups">
+        <div class="ingredient-group">
+          <div class="group-title">
+            <span>01</span>
+            <div>
+              <h3>Base oils</h3>
+              <small>~73% · The nourishing base</small>
+            </div>
+          </div>
+          <div class="ingredient-list">
+            <div><span>Virgin Coconut Oil</span><b>380 ml</b></div>
+            <div><span>Cold Pressed Sesame Oil</span><b>250 ml</b></div>
+            <div><span>Sweet Almond Oil</span><b>70 ml</b></div>
+            <div><span>Black Seed (Kalonji) Oil</span><b>50 ml</b></div>
+          </div>
+        </div>
+
+        <div class="ingredient-group">
+          <div class="group-title">
+            <span>02</span>
+            <div>
+              <h3>Herbal powders</h3>
+              <small>~24% · A botanical mix</small>
+            </div>
+          </div>
+          <div class="ingredient-list">
+            <div><span>Bhringraj</span><b>25 g</b></div>
+            <div><span>Amla</span><b>25 g</b></div>
+            <div><span>Ber (Bair) Leaf</span><b>30 g</b></div>
+            <div><span>Brahmi</span><b>20 g</b></div>
+            <div><span>Methi</span><b>15 g</b></div>
+            <div><span>Hibiscus</span><b>15 g</b></div>
+            <div><span>Curry Leaf</span><b>15 g</b></div>
+            <div><span>Neem</span><b>15 g</b></div>
+            <div><span>Jatamansi</span><b>10 g</b></div>
+          </div>
+        </div>
+
+        <div class="ingredient-group">
+          <div class="group-title">
+            <span>03</span>
+            <div>
+              <h3>Actives</h3>
+              <small>~3% · Finishing touches</small>
+            </div>
+          </div>
+          <div class="ingredient-list">
+            <div><span>Rosemary Essential Oil</span><b>10 ml</b></div>
+            <div><span>Lavender Essential Oil</span><b>8 ml</b></div>
+            <div><span>Natural Vitamin E</span><b>12 ml</b></div>
+          </div>
+        </div>
+      </div>
+
+      <p class="formula-note">
+        Ingredient quantities shown as provided in the BAIRA formula breakdown.
+      </p>
+    </section>
+
+    <!-- RITUAL BANNER -->
     <section class="ritual-section">
-      <div class="ritual-inner"><p class="eyebrow">YOUR MOMENT OF CARE</p><h2>Slow down.<br><em>Oil up. Feel good.</em></h2><p>Bring a little intention to your hair-care routine with BAIRA Premium Herbal Hair Oil.</p><a class="light-btn" href="#shop">Shop BAIRA <span>↗</span></a></div>
-      <div class="ritual-leaf">✳</div>
+      <div class="ritual-inner">
+        <p class="eyebrow"><span class="eyebrow-line"></span>YOUR MOMENT OF CARE</p>
+        <h2>Slow down. <em>Oil up. Feel good.</em></h2>
+        <p>
+          Bring a little intention to your hair-care routine with BAIRA Premium Herbal Hair Oil.
+        </p>
+        <a href="#shop" class="light-btn">Shop BAIRA <span>↗</span></a>
+      </div>
+      <div class="ritual-leaf" aria-hidden="true">✳</div>
     </section>
 
-    <section class="connect-section section-pad">
-      <p class="eyebrow">LET'S STAY CONNECTED</p><h2>We'd love to<br><em>hear from you.</em></h2>
-      <p>Questions about BAIRA or ready to place an order? Say hello on WhatsApp or follow along on Instagram.</p>
-      <a class="contact-link" href="https://www.instagram.com/bairaindia/" target="_blank" rel="noopener"><span class="social-icon">◎</span><span><small>FOLLOW OUR JOURNEY</small><b>@bairaindia</b></span><span class="arrow">↗</span></a>
-      <a class="contact-link" href="https://wa.me/918384879754" target="_blank" rel="noopener"><span class="social-icon">◉</span><span><small>CHAT WITH US</small><b>+91 83848 79754</b></span><span class="arrow">↗</span></a>
+    <!-- CONNECT SECTION -->
+    <section id="connect" class="connect-section section-pad">
+      <p class="eyebrow"><span class="eyebrow-line"></span>LET'S STAY CONNECTED</p>
+      <h2>We'd love to <em>hear from you.</em></h2>
+      <p>
+        Questions about BAIRA or ready to place an order? Say hello on WhatsApp or follow along on Instagram.
+      </p>
+
+      <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="contact-link">
+
+        <span class="social-icon" aria-hidden="true">◎</span>
+        <span>
+          <small>FOLLOW OUR JOURNEY</small>
+          <b>@bairaindia</b>
+        </span>
+        <span class="arrow">↗</span>
+      </a>
+
+      <a href="https://wa.me/918384879754" target="_blank" rel="noopener noreferrer" class="contact-link">
+
+        <span class="social-icon" aria-hidden="true">◉</span>
+        <span>
+          <small>CHAT WITH US</small>
+          <b>+91 83848 79754</b>
+        </span>
+        <span class="arrow">↗</span>
+      </a>
     </section>
   </main>
 
-  <footer class="site-footer"><a href="#home" class="footer-brand">BAIRA<span>✳</span></a><p>Rooted in nature. Made for your ritual.</p><div class="footer-bottom"><span>© <span id="year"></span> BAIRA India</span><span class="developer">Developed by RH Develops</span></div></footer>
+  <footer class="site-footer">
+    <a href="#" class="footer-brand">BAIRA<span>✳</span></a>
+    <p>Rooted in nature. Made for your ritual.</p>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> BAIRA India</span>
+      <span class="developer">Developed by RH Develops</span>
+    </div>
+  </footer>
 
-  <a class="whatsapp-float" href="https://wa.me/918384879754?text=Hi%20BAIRA%2C%20I%27d%20like%20to%20know%20more%20about%20your%20hair%20oil." target="_blank" rel="noopener" aria-label="Chat with BAIRA on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.36L3.3 28.9l6.7-1.75A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.9 0-3.75-.5-5.38-1.47l-.39-.23-3.98 1.04 1.06-3.87-.25-.4a10.4 10.4 0 1 1 8.94 4.93Zm5.7-7.8c-.31-.16-1.85-.91-2.14-1.02-.29-.1-.5-.16-.71.16-.21.31-.82 1.02-1 1.23-.18.21-.37.23-.68.08-.31-.16-1.31-.48-2.5-1.53-.92-.82-1.54-1.83-1.72-2.14-.18-.31-.02-.48.14-.64.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.7-.97-2.33-.26-.61-.52-.53-.71-.54h-.61c-.21 0-.55.08-.84.39-.29.31-1.1 1.07-1.1 2.61s1.13 3.03 1.29 3.24c.16.21 2.22 3.39 5.38 4.75.75.32 1.34.52 1.8.66.76.24 1.45.2 2 .12.61-.09 1.85-.76 2.11-1.49.26-.73.26-1.36.18-1.49-.08-.13-.29-.21-.6-.37Z"/></svg></a>
+  <a href="https://wa.me/8384879754." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16.01 3.2c-7.07 0-12.8 5.73-12.8 12.8 0 2.26.59 4.46 1.71 6.4L3.1 28.8l6.58-1.73a12.74 12.74 0 0 0 6.33 1.68h.01c7.06 0 12.79-5.73 12.79-12.8 0-3.42-1.33-6.63-3.75-9.05A12.72 12.72 0 0 0 16.01 3.2zm0 23.4c-1.91 0-3.79-.51-5.43-1.48l-.39-.23-3.9 1.02 1.04-3.8-.25-.4a10.6 10.6 0 0 1-1.63-5.66c0-5.87 4.78-10.65 10.66-10.65 2.84 0 5.52 1.11 7.53 3.12a10.58 10.58 0 0 1 3.12 7.53c0 5.88-4.78 10.65-10.65 10.65zm5.84-7.97c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.51-.16-.72.16-.21.32-.83 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.89-1.78-2.21-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.74-.99-2.38-.26-.62-.53-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.09 1.31 3.3c.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.68.77.24 1.47.21 2.02.13.62-.09 1.89-.77 2.16-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37z"/>
+    </svg>
+  </a>
+
   <script src="script.js"></script>
 </body>
 </html>
