@@ -1,13 +1,13 @@
-/* BAIRA INDIA — mobile-first vertical layout */
+/* BAIRA INDIA — zoomed mobile-first vertical layout */
 :root {
   --green: #173d2b;
   --green2: #28543b;
   --cream: #f7f6ef;
   --paper: #fffefa;
   --ink: #202b23;
-  --muted: #62695f;
+  --muted: #586055;
   --gold: #bd9654;
-  --line: #e4e1d4;
+  --line: #e2dfd1;
 }
 
 * {
@@ -17,7 +17,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 84px;
+  scroll-padding-top: 88px;
 }
 
 body {
@@ -25,8 +25,8 @@ body {
   background: var(--cream);
   color: var(--ink);
   font-family: 'DM Sans', Arial, sans-serif;
-  font-size: 18px;
-  line-height: 1.5;
+  font-size: 20px;
+  line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
@@ -38,14 +38,14 @@ img {
 
 /* ANNOUNCEMENT BAR */
 .announcement {
-  min-height: 40px;
+  min-height: 44px;
   background: var(--green);
   color: #f8f5e9;
   text-align: center;
-  padding: 11px 14px;
-  font-size: 12px;
-  font-weight: 500;
-  letter-spacing: 0.1em;
+  padding: 12px 10px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
 }
 
@@ -56,24 +56,24 @@ img {
 
 /* STICKY HEADER */
 .site-header {
-  height: 78px;
-  padding: 0 20px;
+  height: 84px;
+  padding: 0 14px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: rgba(247, 246, 239, 0.96);
+  background: rgba(247, 246, 239, 0.97);
   position: sticky;
   top: 0;
   z-index: 20;
-  border-bottom: 1px solid rgba(23, 61, 43, 0.08);
+  border-bottom: 1px solid rgba(23, 61, 43, 0.1);
   backdrop-filter: blur(12px);
 }
 
 .brand {
   display: flex;
   align-items: center;
-  width: 138px;
-  height: 56px;
+  width: 156px;
+  height: 64px;
   overflow: hidden;
 }
 
@@ -88,9 +88,9 @@ img {
   background: var(--green);
   color: #ffffff;
   text-decoration: none;
-  padding: 13px 20px;
-  border-radius: 30px;
-  font-size: 15px;
+  padding: 15px 22px;
+  border-radius: 34px;
+  font-size: 16.5px;
   font-weight: 700;
   transition: transform 0.18s ease, background-color 0.18s ease;
 }
@@ -104,8 +104,8 @@ img {
 }
 
 .section-pad {
-  padding-left: 20px;
-  padding-right: 20px;
+  padding-left: 14px;
+  padding-right: 14px;
 }
 
 /* HERO SECTION */
@@ -113,8 +113,8 @@ img {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 28px;
-  padding: 36px 20px 38px;
+  gap: 26px;
+  padding: 32px 14px 36px;
 }
 
 .hero-copy,
@@ -124,22 +124,22 @@ img {
 }
 
 .eyebrow {
-  font-size: 12.5px;
-  line-height: 1.5;
-  letter-spacing: 0.14em;
+  font-size: 13.5px;
+  line-height: 1.45;
+  letter-spacing: 0.13em;
   font-weight: 700;
   color: var(--green2);
-  margin: 0 0 16px;
+  margin: 0 0 14px;
   text-transform: uppercase;
 }
 
 .eyebrow-line {
   display: inline-block;
-  width: 26px;
-  height: 1.5px;
+  width: 24px;
+  height: 2px;
   background: var(--gold);
   vertical-align: middle;
-  margin-right: 9px;
+  margin-right: 8px;
 }
 
 .hero h1,
@@ -150,8 +150,8 @@ img {
   font-family: 'Playfair Display', Georgia, serif;
   font-weight: 500;
   letter-spacing: -0.04em;
-  font-size: clamp(48px, 13.5vw, 68px);
-  line-height: 1.03;
+  font-size: clamp(54px, 15.5vw, 74px);
+  line-height: 1.01;
   margin: 0;
   color: var(--green);
 }
@@ -164,10 +164,10 @@ h2 em {
 }
 
 .hero-desc {
-  font-size: 19px;
-  line-height: 1.68;
+  font-size: 20.5px;
+  line-height: 1.65;
   color: var(--muted);
-  margin: 20px 0 26px;
+  margin: 18px 0 26px;
 }
 
 .primary-btn,
@@ -175,18 +175,18 @@ h2 em {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 18px;
   text-decoration: none;
   width: 100%;
-  max-width: 340px;
-  min-height: 66px;
-  padding: 18px 24px;
-  border-radius: 40px;
+  max-width: none;
+  min-height: 76px;
+  padding: 20px 26px;
+  border-radius: 42px;
   background: var(--green);
   color: #ffffff;
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 700;
-  box-shadow: 0 10px 24px rgba(23, 61, 43, 0.15);
+  box-shadow: 0 12px 26px rgba(23, 61, 43, 0.18);
   transition: transform 0.18s ease, background-color 0.18s ease;
 }
 
@@ -198,7 +198,7 @@ h2 em {
 
 .primary-btn span,
 .light-btn span {
-  font-size: 24px;
+  font-size: 26px;
   line-height: 1;
 }
 
@@ -206,13 +206,14 @@ h2 em {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-top: 22px;
-  font-size: 16.5px;
-  color: #6c756b;
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #5e675d;
 }
 
 .note-icon {
-  font-size: 21px;
+  font-size: 22px;
   color: var(--gold);
 }
 
@@ -223,11 +224,11 @@ h2 em {
 
 .hero-image-wrap {
   width: 100%;
-  aspect-ratio: 1 / 1.04;
-  border-radius: 150px 150px 22px 22px;
+  aspect-ratio: 1 / 1.06;
+  border-radius: 165px 165px 20px 20px;
   overflow: hidden;
   background: #e6dfc9;
-  box-shadow: 0 14px 32px rgba(23, 61, 43, 0.08);
+  box-shadow: 0 14px 32px rgba(23, 61, 43, 0.09);
 }
 
 .hero-image-wrap img {
@@ -240,30 +241,30 @@ h2 em {
 .image-stamp {
   position: absolute;
   right: 10px;
-  bottom: 14px;
+  bottom: 12px;
   background: var(--paper);
-  width: 90px;
-  height: 90px;
+  width: 96px;
+  height: 96px;
   border-radius: 50%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  border: 1px solid #d8cda9;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  border: 1.5px solid #d8cda9;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
   color: var(--green);
   transform: rotate(9deg);
 }
 
 .image-stamp span {
   font-family: 'Playfair Display', serif;
-  font-size: 19px;
+  font-size: 20px;
   letter-spacing: 0.08em;
 }
 
 .image-stamp small {
   text-align: center;
-  font-size: 7px;
+  font-size: 7.5px;
   line-height: 1.35;
   letter-spacing: 0.14em;
   margin-top: 3px;
@@ -276,9 +277,9 @@ h2 em {
   flex-direction: column;
   align-items: center;
   gap: 0;
-  padding: 6px 24px;
+  padding: 6px 16px;
   color: var(--green);
-  font-size: 17px;
+  font-size: 18.5px;
   font-weight: 700;
   text-align: center;
 }
@@ -287,43 +288,43 @@ h2 em {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 11px;
-  min-height: 56px;
+  gap: 12px;
+  min-height: 60px;
   width: 100%;
 }
 
 .trust-strip span {
   color: #b18b4e;
-  font-size: 21px;
+  font-size: 22px;
 }
 
 .trust-strip i {
   display: block;
   height: 1px;
   width: 100%;
-  max-width: 660px;
+  max-width: 720px;
   background: #cbd2c3;
 }
 
 /* SHOP SECTION */
 .shop-section {
-  padding-top: 64px;
-  padding-bottom: 68px;
+  padding-top: 58px;
+  padding-bottom: 62px;
 }
 
 .section-heading {
-  margin-bottom: 30px;
+  margin-bottom: 28px;
 }
 
 .section-heading h2 {
-  font-size: clamp(46px, 12vw, 64px);
+  font-size: clamp(50px, 14vw, 68px);
 }
 
 .section-heading > p:last-child {
-  font-size: 18.5px;
-  line-height: 1.65;
+  font-size: 20px;
+  line-height: 1.6;
   color: var(--muted);
-  margin: 16px 0 0;
+  margin: 14px 0 0;
 }
 
 .product-grid {
@@ -338,12 +339,12 @@ h2 em {
   border: 1px solid #e6e1d2;
   border-radius: 22px;
   overflow: hidden;
-  box-shadow: 0 12px 32px rgba(37, 58, 37, 0.07);
+  box-shadow: 0 12px 32px rgba(37, 58, 37, 0.08);
 }
 
 .product-photo {
   width: 100%;
-  aspect-ratio: 1 / 1.02;
+  aspect-ratio: 1 / 1.04;
   position: relative;
   background: #eee8d7;
   overflow: hidden;
@@ -359,14 +360,14 @@ h2 em {
 .photo-tag {
   position: absolute;
   z-index: 1;
-  left: 16px;
-  top: 16px;
-  background: rgba(255, 253, 242, 0.95);
+  left: 14px;
+  top: 14px;
+  background: rgba(255, 253, 242, 0.96);
   border: 1px solid #ded5bd;
   border-radius: 30px;
-  padding: 9px 15px;
-  font-size: 11.5px;
-  letter-spacing: 0.13em;
+  padding: 10px 16px;
+  font-size: 12.5px;
+  letter-spacing: 0.12em;
   font-weight: 700;
   color: var(--green);
 }
@@ -378,47 +379,47 @@ h2 em {
 }
 
 .product-info {
-  padding: 24px 22px 24px;
+  padding: 24px 18px 24px;
 }
 
 .product-title-row {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 8px;
+  gap: 6px;
 }
 
 .product-title-row h3 {
   font-family: 'Playfair Display', serif;
-  font-size: 28px;
-  line-height: 1.2;
+  font-size: 31px;
+  line-height: 1.18;
   font-weight: 600;
   color: var(--green);
   margin: 0 0 6px;
 }
 
 .product-title-row p {
-  font-size: 17px;
+  font-size: 18.5px;
   color: var(--muted);
   margin: 0;
 }
 
 .product-title-row strong {
   font-family: 'Playfair Display', serif;
-  font-size: 36px;
+  font-size: 40px;
   color: var(--green);
   white-space: nowrap;
 }
 
 .mini-specs {
   list-style: none;
-  padding: 18px 0 20px;
+  padding: 16px 0 20px;
   margin: 0;
   display: flex;
   flex-direction: column;
   gap: 10px;
-  color: #5c6359;
-  font-size: 17px;
+  color: #535a50;
+  font-size: 18.5px;
 }
 
 .mini-specs li::first-letter {
@@ -427,23 +428,23 @@ h2 em {
 
 .saving {
   margin: 16px 0 20px;
-  padding: 14px 16px;
+  padding: 15px 16px;
   background: #f1f1e7;
-  border-radius: 10px;
+  border-radius: 12px;
   color: var(--green);
-  font-size: 16.5px;
-  font-weight: 500;
+  font-size: 18px;
+  font-weight: 600;
 }
 
 .order-btn {
   width: 100%;
-  min-height: 66px;
+  min-height: 76px;
   border: 0;
-  border-radius: 14px;
+  border-radius: 16px;
   background: #d9e3d5;
   color: var(--green);
-  font: 700 18.5px 'DM Sans', sans-serif;
-  padding: 18px 22px;
+  font: 700 20px 'DM Sans', sans-serif;
+  padding: 20px 24px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -452,7 +453,7 @@ h2 em {
 }
 
 .order-btn span {
-  font-size: 24px;
+  font-size: 26px;
 }
 
 .dark-btn {
@@ -462,10 +463,10 @@ h2 em {
 
 .order-note {
   text-align: center;
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.65;
-  color: #7c8074;
-  margin: 22px 4px 0;
+  color: #74786c;
+  margin: 22px 2px 0;
 }
 /* STORY / BEFORE & AFTER SECTION */
 .story-section {
@@ -491,18 +492,18 @@ h2 em {
 
 .story-copy {
   order: 2;
-  padding: 42px 22px 46px;
+  padding: 40px 14px 46px;
 }
 
 .story-copy h2 {
-  font-size: clamp(46px, 12vw, 64px);
+  font-size: clamp(50px, 14vw, 68px);
 }
 
 .story-copy > p:not(.eyebrow) {
-  font-size: 18.5px;
-  line-height: 1.75;
+  font-size: 20px;
+  line-height: 1.72;
   color: var(--muted);
-  margin: 20px 0;
+  margin: 18px 0 22px;
 }
 
 .text-link {
@@ -510,29 +511,29 @@ h2 em {
   gap: 12px;
   align-items: center;
   color: var(--green);
-  font-size: 18px;
+  font-size: 19.5px;
   font-weight: 700;
   text-decoration: none;
-  border-bottom: 1.5px solid #a7b19e;
+  border-bottom: 2px solid #a7b19e;
   padding-bottom: 8px;
 }
 
 .text-link span {
-  font-size: 22px;
+  font-size: 24px;
 }
 
 .disclaimer {
   display: block;
-  color: #7e8278;
-  font-size: 13px;
+  color: #74786c;
+  font-size: 14px;
   line-height: 1.6;
   margin-top: 22px;
 }
 
 /* INGREDIENTS SECTION */
 .ingredients-section {
-  padding-top: 68px;
-  padding-bottom: 68px;
+  padding-top: 62px;
+  padding-bottom: 62px;
 }
 
 .centered {
@@ -544,7 +545,7 @@ h2 em {
 }
 
 .centered > p:last-child {
-  margin: 16px 0 0;
+  margin: 14px 0 0;
 }
 
 .ingredient-groups {
@@ -564,31 +565,31 @@ h2 em {
 .group-title {
   display: flex;
   align-items: center;
-  gap: 16px;
-  padding: 20px 19px;
+  gap: 15px;
+  padding: 20px 16px;
   background: #edf0e7;
 }
 
 .group-title > span {
   font-family: 'Playfair Display', serif;
-  font-size: 34px;
+  font-size: 36px;
   color: #b18b4e;
 }
 
 .group-title h3 {
   font-family: 'Playfair Display', serif;
   color: var(--green);
-  font-size: 25px;
+  font-size: 27px;
   margin: 0 0 3px;
 }
 
 .group-title small {
-  color: #7a8275;
-  font-size: 14.5px;
+  color: #727a6d;
+  font-size: 15.5px;
 }
 
 .ingredient-list {
-  padding: 4px 19px;
+  padding: 4px 16px;
 }
 
 .ingredient-list div {
@@ -596,11 +597,11 @@ h2 em {
   justify-content: space-between;
   align-items: center;
   gap: 12px;
-  padding: 16px 0;
+  padding: 17px 0;
   border-bottom: 1px solid #efeee8;
-  font-size: 17px;
+  font-size: 18.5px;
   line-height: 1.4;
-  color: #4d564c;
+  color: #464f45;
 }
 
 .ingredient-list div:last-child {
@@ -608,7 +609,7 @@ h2 em {
 }
 
 .ingredient-list b {
-  font-size: 17px;
+  font-size: 18.5px;
   font-weight: 700;
   color: var(--green);
   white-space: nowrap;
@@ -616,8 +617,8 @@ h2 em {
 
 .formula-note {
   text-align: left;
-  color: #7e8278;
-  font-size: 13px;
+  color: #74786c;
+  font-size: 14px;
   line-height: 1.6;
   margin: 18px 0 0;
 }
@@ -626,7 +627,7 @@ h2 em {
 .ritual-section {
   background: var(--green);
   color: #f8f5e9;
-  padding: 58px 22px;
+  padding: 56px 14px;
   position: relative;
   overflow: hidden;
 }
@@ -642,7 +643,7 @@ h2 em {
 
 .ritual-inner h2 {
   color: #ffffff;
-  font-size: clamp(46px, 12vw, 64px);
+  font-size: clamp(50px, 14vw, 68px);
 }
 
 .ritual-inner h2 em {
@@ -651,15 +652,16 @@ h2 em {
 
 .ritual-inner > p:not(.eyebrow) {
   color: #d5dfd2;
-  font-size: 18.5px;
-  line-height: 1.75;
+  font-size: 20px;
+  line-height: 1.72;
   margin: 18px 0 26px;
 }
 
 .light-btn {
   background: #f5f1e4;
   color: var(--green);
-  max-width: 290px;
+  width: 100%;
+  max-width: none;
 }
 
 .ritual-leaf {
@@ -674,40 +676,40 @@ h2 em {
 
 /* CONNECT SECTION */
 .connect-section {
-  padding-top: 68px;
-  padding-bottom: 62px;
+  padding-top: 62px;
+  padding-bottom: 58px;
 }
 
 .connect-section h2 {
-  font-size: clamp(46px, 12vw, 64px);
+  font-size: clamp(50px, 14vw, 68px);
 }
 
 .connect-section > p:not(.eyebrow) {
   color: var(--muted);
-  font-size: 18.5px;
-  line-height: 1.75;
+  font-size: 20px;
+  line-height: 1.72;
   margin: 18px 0 26px;
 }
 
 .contact-link {
   display: flex;
   align-items: center;
-  gap: 16px;
-  padding: 20px 0;
+  gap: 15px;
+  padding: 22px 0;
   border-bottom: 1px solid var(--line);
   text-decoration: none;
   color: var(--green);
 }
 
 .social-icon {
-  width: 52px;
-  height: 52px;
-  flex: 0 0 52px;
+  width: 56px;
+  height: 56px;
+  flex: 0 0 56px;
   display: grid;
   place-items: center;
   background: #e8ecdf;
   border-radius: 50%;
-  font-size: 27px;
+  font-size: 28px;
 }
 
 .contact-link span:nth-child(2) {
@@ -717,19 +719,19 @@ h2 em {
 }
 
 .contact-link small {
-  font-size: 11.5px;
-  letter-spacing: 0.13em;
-  color: #7e8278;
+  font-size: 12.5px;
+  letter-spacing: 0.12em;
+  color: #74786c;
   font-weight: 700;
 }
 
 .contact-link b {
-  font-size: 19px;
+  font-size: 20.5px;
 }
 
 .contact-link .arrow {
   margin-left: auto;
-  font-size: 24px;
+  font-size: 26px;
 }
 
 /* FOOTER */
@@ -737,12 +739,12 @@ h2 em {
   background: #102d20;
   color: #f5f1e4;
   text-align: center;
-  padding: 42px 20px 26px;
+  padding: 42px 14px 28px;
 }
 
 .footer-brand {
   font-family: 'Playfair Display', serif;
-  font-size: 38px;
+  font-size: 40px;
   letter-spacing: 0.16em;
   color: #ffffff;
   text-decoration: none;
@@ -756,7 +758,7 @@ h2 em {
 }
 
 .site-footer > p {
-  font-size: 16px;
+  font-size: 17px;
   color: #b9c5b7;
   margin: 10px 0 28px;
 }
@@ -769,28 +771,28 @@ h2 em {
   align-items: center;
   gap: 10px;
   color: #aab8aa;
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .developer {
-  opacity: 0.65;
+  opacity: 0.7;
   letter-spacing: 0.05em;
 }
 
 /* FLOATING WHATSAPP */
 .whatsapp-float {
   position: fixed;
-  right: 16px;
+  right: 14px;
   bottom: calc(16px + env(safe-area-inset-bottom));
-  width: 64px;
-  height: 64px;
+  width: 68px;
+  height: 68px;
   border-radius: 50%;
   background: #20c76a;
   display: grid;
   place-items: center;
   z-index: 30;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
-  border: 3px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.24);
+  border: 3px solid rgba(255, 255, 255, 0.92);
   transition: transform 0.18s ease;
 }
 
@@ -799,21 +801,23 @@ h2 em {
 }
 
 .whatsapp-float svg {
-  width: 36px;
-  height: 36px;
+  width: 38px;
+  height: 38px;
   fill: #ffffff;
 }
 
 @media (max-width: 380px) {
   .section-pad,
   .hero,
-  .site-header {
-    padding-left: 16px;
-    padding-right: 16px;
+  .site-header,
+  .story-copy,
+  .ritual-section {
+    padding-left: 12px;
+    padding-right: 12px;
   }
 
   .hero h1 {
-    font-size: 46px;
+    font-size: 50px;
   }
 }
 
@@ -823,8 +827,8 @@ h2 em {
   .shop-section,
   .ingredients-section,
   .connect-section {
-    padding-left: max(28px, calc((100% - 700px) / 2));
-    padding-right: max(28px, calc((100% - 700px) / 2));
+    padding-left: max(28px, calc((100% - 720px) / 2));
+    padding-right: max(28px, calc((100% - 720px) / 2));
   }
 
   .hero {
@@ -842,7 +846,7 @@ h2 em {
   .story-image,
   .ingredient-groups,
   .ritual-inner {
-    max-width: 700px;
+    max-width: 720px;
     width: 100%;
     margin-left: auto;
     margin-right: auto;
