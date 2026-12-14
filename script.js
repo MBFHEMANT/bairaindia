@@ -20,7 +20,7 @@ document.querySelectorAll('.order-btn').forEach((button) => {
 // 2. Instagram Link (@bairaindia)
 const instaLink = document.getElementById('insta-link');
 if (instaLink) {
-  instaLink.href = ['https:/', 'https://instagram.com', INSTA_HANDLE, ''].join('/');
+ instaLink.href = `https://www.instagram.com/${INSTA_HANDLE}/`;
 }
 
 // 3. Connect Section WhatsApp Chat Link
