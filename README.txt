@@ -12,5 +12,5 @@ Files: index.html, style.css, script.js, assets/
 Keep all files and the assets folder together.
 Open index.html to preview or upload the folder contents to GitHub Pages.
 
-Prices: 120 ml single bottle ₹299; two-bottle combo ₹500.
+Prices: 120 ml single bottle ₹299; two-bottle combo ₹499.
 WhatsApp orders: +91 83848 79754.

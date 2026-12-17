@@ -71,17 +71,31 @@ img {
 
 .brand {
   display: flex;
+  flex-direction: column;
   align-items: center;
+  justify-content: center;
   width: 156px;
-  height: 64px;
-  overflow: hidden;
+  height: 76px;
+  overflow: visible;
+  text-decoration: none;
 }
 
 .brand img {
   width: 100%;
-  height: 100%;
+  height: 52px;
   object-fit: contain;
-  object-position: left center;
+  object-position: center;
+}
+
+.brand-country {
+  color: #000000;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.38em;
+  line-height: 1;
+  margin-top: -2px;
+  padding-left: 0.38em;
 }
 
 .header-order {
